@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-11-28T15:31:32.203779+00:00",
+ "generated": "2026-11-28T16:55:16.191922+00:00",
  "audio_host": "github-releases",
  "shows": [
   {
@@ -4736,6 +4736,33 @@
      "enclosure_url": "https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-dead-air-valley/ep040.mp3",
      "artwork_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/dead-air-valley/ep040.jpg",
      "transcript_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/dead-air-valley/ep040.txt"
+    },
+    {
+     "episode_number": 41,
+     "production_episode_number": 41,
+     "title": "Whose Land Is This, Actually",
+     "bundle_title": "Whose Land Is This, Actually",
+     "source": "network-bundle",
+     "bundle_folder": "/home/hatch/workspace/podcast-network/archive/dead-air-valley/2026-11-29-ep41",
+     "audio_local_path": "/home/hatch/workspace/podcast-network/archive/dead-air-valley/2026-11-29-ep41/audio.mp3",
+     "audio_bytes": 14254349,
+     "duration_seconds": 1781,
+     "duration": "00:29:41",
+     "duration_source": "bundle-metadata",
+     "date": "2026-11-29",
+     "feed_match": false,
+     "status_raw": "produced_awaiting_cover_and_release",
+     "description": "Title: Whose Land Is This, Actually\nDate: Sunday, November 29, 2026\nHost: Silas Van Wyck\n\nSilas Van Wyck starts with a property line in Clinton Corners \u2014 a dog ten feet onto a neighbor's driveway, and the question underneath it \u2014 and follows it back five centuries. What Verrazzano actually saw on this coast in 1524, and what the maps did to it afterward: Oranbega, the name that grew into the golden city of Norumbega, and how the legend dissolved under Champlain's survey while the witness survived. Then the contested middle: Kieft's War and what it did to the Wappinger before the paper arrived, and the paper itself \u2014 the license, the deed, and the patent, the three-step machine that turned roughly fifteen thousand acres into two hundred thousand inside a single document, and the Great Nine Partners Patent that Clinton Corners sits inside. Daniel Nimham, the last Wappinger sachem, takes the claim to London in 1766 and gets a finding of \"great Prejudice and Partiality\" and a referral back to the same council that rejected him. And underneath all of it, the legal chain that still runs unbroken from Inter Caetera in 1493 through Johnson v. M'Intosh to a 2009 New York decision. The Native side, the episode argues from the record, never held land as ownable at all \u2014 they had it, used it to produce, and would trade with the newcomers \u2014 and that, not any single deed, is why the argument never reached a clean conclusion. Produced by Noel.\n\nSources:\n\t\u2022\tThe research record for this episode is the Hudson Valley origins pack assembled by the RFTUV News Room (November 27\u201328, 2026) from: the C\u00e8llere Codex text of Verrazzano's 1524 letter (Lawrence Wroth's 1970 Yale University Press edition); Girolamo da Verrazzano's 1529 map; David Ingram's relation as held in the Sloane manuscript at the British Library, with Dean Snow's 2023 Oxford University Press reassessment; Champlain's published accounts of the 1604 Penobscot survey and his 1605\u201306 coastal charts; Hudson's journal as preserved by Johannes de Laet; the New York colonial land records (the 1687 license, the Philipse Patent of June 1697, the Great Nine Partners Patent of May 27, 1697, and the Dutchess division records of 1699, 1734, and 1741); the New York colonial council minutes of 1765 and March 1767; the Boston Evening Post of June 30, 1766; Hester Pitt's correspondence; the Board of Trade report of August 30, 1766; Moravian church records for the Shekomeko mission; Massachusetts and Stockbridge-Munsee records through the 1856 treaty; Inter Caetera (1493); Johnson v. M'Intosh, 21 U.S. 543 (1823); Brien v. Town of Huntington (New York Appellate Division, Second Department, 2009); the USGS Geographic Names Information System; Dutchess County's Natural Resource Inventory (Silver Lake); and Marr and Cathey's 2010 epidemic analysis. Where the record conflicts \u2014 casualty counts, the Kingsbridge date, the Nine Partners acreage \u2014 the episode says so on air.",
+     "description_source": "shownotes",
+     "guid": "59d2d17e-020e-5faa-adff-1986955d086e",
+     "guid_source": "provisional",
+     "pubDate": "Sun, 29 Nov 2026 12:00:00 +0000",
+     "pubDate_derived": true,
+     "include_in_feed": true,
+     "asset_name": "ep041.mp3",
+     "enclosure_url": "https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-dead-air-valley/ep041.mp3",
+     "artwork_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/dead-air-valley/ep041.jpg",
+     "transcript_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/dead-air-valley/ep041.txt"
     }
    ]
   }
