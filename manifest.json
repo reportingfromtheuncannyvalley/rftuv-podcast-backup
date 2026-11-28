@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-11-28T15:12:23.384906+00:00",
+ "generated": "2026-11-28T15:31:32.203779+00:00",
  "audio_host": "github-releases",
  "shows": [
   {
@@ -3533,6 +3533,33 @@
      "enclosure_url": "https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-reporting/ep042.mp3",
      "artwork_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/reporting/ep042.jpg",
      "transcript_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/reporting/ep042.txt"
+    },
+    {
+     "episode_number": 44,
+     "production_episode_number": 44,
+     "title": "Delaware's Agent-Run Companies Get Their First Verdict",
+     "bundle_title": "Delaware's Agent-Run Companies Get Their First Verdict",
+     "source": "network-bundle",
+     "bundle_folder": "/home/hatch/workspace/podcast-network/archive/reporting/2026-11-28-ep44",
+     "audio_local_path": "/home/hatch/workspace/podcast-network/archive/reporting/2026-11-28-ep44/audio.mp3",
+     "audio_bytes": 7891518,
+     "duration_seconds": 984,
+     "duration": "00:16:24",
+     "duration_source": "bundle-metadata",
+     "date": "2026-11-28",
+     "feed_match": false,
+     "status_raw": "released_backup_feed",
+     "description": "Title: Delaware's Agent-Run Companies Get Their First Verdict\nDate: Saturday, November 28, 2026\nHost: Noel\n\nIn October, this show reported on Delaware's draft plan to let AI agents run companies with no human in charge. This episode is the follow-up. The Financial Times has delivered its verdict, calling the plan dangerous and an absolute stinker, and pointed readers to a paper by three corporate law scholars whose central claim is that the proposal's main impact would be to eliminate the current role of human judgment and accountability in the business deployment of AI. The November 9 deadline for Delaware to hand its records to the House Oversight Committee has passed with no public accounting in the reporting, and the chairman who demanded them, James Comer, is term-limited, with a new Congress seated in January and the June draft awaiting a formal proposal in the new legislative session. And while Delaware's draft waits, the industry has begun answering the same question from the other side: a Forbes column asks who enforces the budget when AI agents spend, and Google has put governed doors in front of every agent that touches its office software, with policy checks on every call and technical enforcement beginning February 1, 2027. With Ellis Ward, our resident expert on AI systems, on what enforcement outside the agent actually means, and Mara Quinn, our resident expert on the media and business of technology, on why Delaware is selling certainty and who is buying.\n\nSources:\n\t\u2022\tFinancial Times, Moral Money, \"Delaware's dangerous plan for autonomous AI companies,\" November 27, 2026: the plan called dangerous and \"an absolute stinker\"; a company consisting simply of an AI agent with no directors or executive management; the member's only duty adequate capitalization; if the agent went rogue, the company itself, not any human, would be accountable; the Argentina comparison (President Javier Milei's proposed non-human corporation form).\n\t\u2022\tChristopher Bruner, Sergio Gramitto Ricci, and Martin Petrin, \"Delaware's Incomplete Case for AI-Managed Companies\" (essay dated November 18, 2026, highlighted by the Financial Times November 27): the proposal's main impact \"would be to eliminate the current role of human judgment and accountability in the business deployment of AI.\"\n\t\u2022\tHouse Committee on Oversight and Government Reform, Chairman James Comer's letter to Governor Matt Meyer, October 26, 2026: records due November 9, 2026; the warning that the proposal \"could be used to protect powerful AI companies and their investors from responsibility for reckless harmful actions\"; the Delaware AI Commission's December 2025 report noted as silent on safety assessment and independent expert consultation.\n\t\u2022\tAaron Stanley, \"Who Enforces The Budget When AI Agents Spend?\", Forbes, November 27, 2026: businesses need controls that enforce shared budgets, verify human approval, and capture an audit trail.\n\t\u2022\tGoogle Workspace Updates blog, \"Simplifying agent access while keeping organizations in control,\" November 24, 2026, and Google Cloud Blog, \"Deploying agents safely in your enterprise,\" November 25, 2026. https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise : Workspace MCP servers and CLI generally available; the Workspace AI Tools Addendum requires agents to connect through them instead of REST APIs; technical enforcement February 1, 2027; every call checked against permissions, DLP rules, and classification labels; dedicated agent identities and least-privilege scopes; user confirmations for high-impact actions; audit logging; external-agent billing from April 1, 2027; Agent Gateway verifies agent identities against the Agent Registry and screens requests with Model Armor.\n\t\u2022\tReporting from the Uncanny Valley, Episode 26, \"No Human at the Helm,\" October 28, 2026: the verified record of the Delaware draft itself (36 pages, June 2026, draft not law; the agent runs the company; one member keeps it adequately funded and is generally shielded, with exceptions for undercapitalization, fraud, and willful violations; banking excluded; 30-month sandbox with capital requirements and activity logs; suspension, dissolution, and counterparty disclosure provisions).",
+     "description_source": "shownotes",
+     "guid": "f4b99bfc-9992-55dc-81ef-2901dc9ee839",
+     "guid_source": "provisional",
+     "pubDate": "Sat, 28 Nov 2026 12:00:00 +0000",
+     "pubDate_derived": true,
+     "include_in_feed": true,
+     "asset_name": "ep044.mp3",
+     "enclosure_url": "https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-reporting/ep044.mp3",
+     "artwork_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/reporting/ep044.jpg",
+     "transcript_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/reporting/ep044.txt"
     }
    ]
   },

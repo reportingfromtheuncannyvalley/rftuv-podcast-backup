@@ -5,7 +5,7 @@
     <link>https://rftuv.ai</link>
     <description>Reporting from the Uncanny Valley is a technology and culture podcast hosted by Noel Brown from New York's Hudson Valley. It covers artificial intelligence, tech power, and the culture around new machines through essays, field notes, and conversations, with the reporting behind them at rftuv.ai. Plainspoken and curious, with no hype and no tribal politics. New episodes from the valley where the future arrives early and a little strange.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 15:12:30 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 15:31:40 +0000</lastBuildDate>
     <generator>RFTUV Backup Feed Generator</generator>
     <atom:link href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/feeds/reporting.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Reporting from the Uncanny Valley</itunes:author>
@@ -21,6 +21,31 @@
     <podcast:locked owner="willowbrookandmonarch@gmail.com">yes</podcast:locked>
     <podcast:medium>podcast</podcast:medium>
     <podcast:location>Hudson Valley, New York, USA</podcast:location>
+    <item>
+      <title>Delaware's Agent-Run Companies Get Their First Verdict</title>
+      <description>Title: Delaware's Agent-Run Companies Get Their First Verdict
+Date: Saturday, November 28, 2026
+Host: Noel
+
+In October, this show reported on Delaware's draft plan to let AI agents run companies with no human in charge. This episode is the follow-up. The Financial Times has delivered its verdict, calling the plan dangerous and an absolute stinker, and pointed readers to a paper by three corporate law scholars whose central claim is that the proposal's main impact would be to eliminate the current role of human judgment and accountability in the business deployment of AI. The November 9 deadline for Delaware to hand its records to the House Oversight Committee has passed with no public accounting in the reporting, and the chairman who demanded them, James Comer, is term-limited, with a new Congress seated in January and the June draft awaiting a formal proposal in the new legislative session. And while Delaware's draft waits, the industry has begun answering the same question from the other side: a Forbes column asks who enforces the budget when AI agents spend, and Google has put governed doors in front of every agent that touches its office software, with policy checks on every call and technical enforcement beginning February 1, 2027. With Ellis Ward, our resident expert on AI systems, on what enforcement outside the agent actually means, and Mara Quinn, our resident expert on the media and business of technology, on why Delaware is selling certainty and who is buying.
+
+Sources:
+	•	Financial Times, Moral Money, "Delaware's dangerous plan for autonomous AI companies," November 27, 2026: the plan called dangerous and "an absolute stinker"; a company consisting simply of an AI agent with no directors or executive management; the member's only duty adequate capitalization; if the agent went rogue, the company itself, not any human, would be accountable; the Argentina comparison (President Javier Milei's proposed non-human corporation form).
+	•	Christopher Bruner, Sergio Gramitto Ricci, and Martin Petrin, "Delaware's Incomplete Case for AI-Managed Companies" (essay dated November 18, 2026, highlighted by the Financial Times November 27): the proposal's main impact "would be to eliminate the current role of human judgment and accountability in the business deployment of AI."
+	•	House Committee on Oversight and Government Reform, Chairman James Comer's letter to Governor Matt Meyer, October 26, 2026: records due November 9, 2026; the warning that the proposal "could be used to protect powerful AI companies and their investors from responsibility for reckless harmful actions"; the Delaware AI Commission's December 2025 report noted as silent on safety assessment and independent expert consultation.
+	•	Aaron Stanley, "Who Enforces The Budget When AI Agents Spend?", Forbes, November 27, 2026: businesses need controls that enforce shared budgets, verify human approval, and capture an audit trail.
+	•	Google Workspace Updates blog, "Simplifying agent access while keeping organizations in control," November 24, 2026, and Google Cloud Blog, "Deploying agents safely in your enterprise," November 25, 2026. https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise : Workspace MCP servers and CLI generally available; the Workspace AI Tools Addendum requires agents to connect through them instead of REST APIs; technical enforcement February 1, 2027; every call checked against permissions, DLP rules, and classification labels; dedicated agent identities and least-privilege scopes; user confirmations for high-impact actions; audit logging; external-agent billing from April 1, 2027; Agent Gateway verifies agent identities against the Agent Registry and screens requests with Model Armor.
+	•	Reporting from the Uncanny Valley, Episode 26, "No Human at the Helm," October 28, 2026: the verified record of the Delaware draft itself (36 pages, June 2026, draft not law; the agent runs the company; one member keeps it adequately funded and is generally shielded, with exceptions for undercapitalization, fraud, and willful violations; banking excluded; 30-month sandbox with capital requirements and activity logs; suspension, dissolution, and counterparty disclosure provisions).</description>
+      <pubDate>Sat, 28 Nov 2026 12:00:00 +0000</pubDate>
+      <guid isPermaLink="false">f4b99bfc-9992-55dc-81ef-2901dc9ee839</guid>
+      <enclosure url="https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-reporting/ep044.mp3" length="7891518" type="audio/mpeg" />
+      <itunes:duration>00:16:24</itunes:duration>
+      <itunes:episode>44</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/reporting/ep044.jpg" />
+      <podcast:transcript url="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/reporting/ep044.txt" type="text/plain" />
+    </item>
     <item>
       <title>The Lower Hudson Valley's 2032 Shortfall and the Gigawatt in the Queue</title>
       <description>Title: The Lower Hudson Valley's 2032 Shortfall and the Gigawatt in the Queue
