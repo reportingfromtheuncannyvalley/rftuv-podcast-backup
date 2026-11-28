@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-11-28T14:46:08.100823+00:00",
+ "generated": "2026-11-28T15:12:23.384906+00:00",
  "audio_host": "github-releases",
  "shows": [
   {
@@ -2327,6 +2327,33 @@
      "enclosure_url": "https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-briefing/ep083.mp3",
      "artwork_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/ep083.jpg",
      "transcript_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/briefing/ep083.txt"
+    },
+    {
+     "episode_number": 84,
+     "production_episode_number": 84,
+     "title": "Pawling's Last-Second Title, Kingston's Neighbor Grants, Dutchess Childcare Seats",
+     "bundle_title": "Pawling's Last-Second Title, Kingston's Neighbor Grants, Dutchess Childcare Seats",
+     "source": "network-bundle",
+     "bundle_folder": "/home/hatch/workspace/podcast-network/archive/briefing/2026-11-28-ep84",
+     "audio_local_path": "/home/hatch/workspace/podcast-network/archive/briefing/2026-11-28-ep84/audio.mp3",
+     "audio_bytes": 2703870,
+     "duration_seconds": 335,
+     "duration": "00:05:35",
+     "duration_source": "bundle-metadata",
+     "date": "2026-11-28",
+     "feed_match": false,
+     "status_raw": "released_backup_feed",
+     "description": "Pawling beat defending champion Morrisville-Eaton 22 to 20 at Vestal on Friday, scoring the tying touchdown and the winning two-point conversion in the final thirty seconds to take the New York State eight-man championship and finish 11 and 0. In Kingston, a participatory grant fund designed by eighteen residents and decided by a circle of neighbors opens its second cycle in January. And Dutchess County, one of three counties in the state's First 3 NY pilot, has more than twenty million dollars a year committed to new childcare seats and is asking parents where the need is.\n\n0:00 Pawling wins the state eight-man title in the final thirty seconds\n3:03 Kingston Common Futures: the neighbors decide where the grant money goes\n4:28 Dutchess County's twenty million dollars for childcare seats\n\n## Stories and sources\n\n- Pawling's state title: RFTUV's own reporting by June Mercer, \"Pawling's Last Drive: An Eight-Man State Title Won in the Final Thirty Seconds\" (November 28, 2026), drawn from the Poughkeepsie Journal's game report (November 27, 2026) and The Highlands Current on eight-man football's growth.\n- Kingston Common Futures: RFTUV's own reporting by June Mercer (November 28, 2026), drawn from the fund's own published pages (kingstoncommonfutures.org) and the Good Work Institute.\n- Dutchess County childcare: Dutchess County's First 3 NY announcement (dutchessny.gov), the Governor's office (governor.ny.gov), Mid Hudson News (November 22, 2026), and the Poughkeepsie Journal.",
+     "description_source": "shownotes",
+     "guid": "1aa40e22-e5e2-5206-93e2-e5840d5fbc11",
+     "guid_source": "provisional",
+     "pubDate": "Sat, 28 Nov 2026 12:10:00 +0000",
+     "pubDate_derived": true,
+     "include_in_feed": true,
+     "asset_name": "ep084.mp3",
+     "enclosure_url": "https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-briefing/ep084.mp3",
+     "artwork_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/ep084.jpg",
+     "transcript_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/briefing/ep084.txt"
     }
    ]
   },

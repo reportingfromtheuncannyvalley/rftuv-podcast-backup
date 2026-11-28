@@ -5,7 +5,7 @@
     <link>https://rftuv.ai</link>
     <description>The RFTUV Briefing is a short AI news and tech news podcast from Reporting from the Uncanny Valley (RFTUV), built from reporting and analysis at rftuv.ai. In a few minutes: what changed, why it matters, and what to watch next, in plain language. A quick briefing on artificial intelligence, technology, culture, and power, reported by humans.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 14:46:18 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 15:12:30 +0000</lastBuildDate>
     <generator>RFTUV Backup Feed Generator</generator>
     <atom:link href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/feeds/briefing.xml" rel="self" type="application/rss+xml" />
     <itunes:author>The RFTUV Briefing</itunes:author>
@@ -20,6 +20,29 @@
     <podcast:guid>dd1b915a-98c8-59c0-a2ce-b5f61f5255a9</podcast:guid>
     <podcast:locked owner="willowbrookandmonarch@gmail.com">yes</podcast:locked>
     <podcast:medium>podcast</podcast:medium>
+    <item>
+      <title>Pawling's Last-Second Title, Kingston's Neighbor Grants, Dutchess Childcare Seats</title>
+      <description>Pawling beat defending champion Morrisville-Eaton 22 to 20 at Vestal on Friday, scoring the tying touchdown and the winning two-point conversion in the final thirty seconds to take the New York State eight-man championship and finish 11 and 0. In Kingston, a participatory grant fund designed by eighteen residents and decided by a circle of neighbors opens its second cycle in January. And Dutchess County, one of three counties in the state's First 3 NY pilot, has more than twenty million dollars a year committed to new childcare seats and is asking parents where the need is.
+
+0:00 Pawling wins the state eight-man title in the final thirty seconds
+3:03 Kingston Common Futures: the neighbors decide where the grant money goes
+4:28 Dutchess County's twenty million dollars for childcare seats
+
+## Stories and sources
+
+- Pawling's state title: RFTUV's own reporting by June Mercer, "Pawling's Last Drive: An Eight-Man State Title Won in the Final Thirty Seconds" (November 28, 2026), drawn from the Poughkeepsie Journal's game report (November 27, 2026) and The Highlands Current on eight-man football's growth.
+- Kingston Common Futures: RFTUV's own reporting by June Mercer (November 28, 2026), drawn from the fund's own published pages (kingstoncommonfutures.org) and the Good Work Institute.
+- Dutchess County childcare: Dutchess County's First 3 NY announcement (dutchessny.gov), the Governor's office (governor.ny.gov), Mid Hudson News (November 22, 2026), and the Poughkeepsie Journal.</description>
+      <pubDate>Sat, 28 Nov 2026 12:10:00 +0000</pubDate>
+      <guid isPermaLink="false">1aa40e22-e5e2-5206-93e2-e5840d5fbc11</guid>
+      <enclosure url="https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-briefing/ep084.mp3" length="2703870" type="audio/mpeg" />
+      <itunes:duration>00:05:35</itunes:duration>
+      <itunes:episode>84</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/ep084.jpg" />
+      <podcast:transcript url="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/briefing/ep084.txt" type="text/plain" />
+    </item>
     <item>
       <title>Senate Leader Stewart-Cousins Dies at 76, Break-Ins Probed, Power Returning</title>
       <description>Senate Majority Leader Andrea Stewart-Cousins, the first woman and the first person of color to lead the New York State Senate, has died at 76. At least five small businesses across Westchester and Putnam counties were broken into in one early-morning string on Wednesday, and it is still unclear whether the incidents are connected. And power crews are pushing restoration through the weekend after the Thanksgiving storm left tens of thousands of Hudson Valley and Catskills homes in the dark.
