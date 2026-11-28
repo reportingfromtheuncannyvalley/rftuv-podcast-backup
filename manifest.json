@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-11-26T18:30:50.599177+00:00",
+ "generated": "2026-11-28T14:46:08.100823+00:00",
  "audio_host": "github-releases",
  "shows": [
   {
@@ -2300,6 +2300,33 @@
      "enclosure_url": "https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-briefing/ep082.mp3",
      "artwork_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/ep082.jpg",
      "transcript_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/briefing/ep082.txt"
+    },
+    {
+     "episode_number": 83,
+     "production_episode_number": 83,
+     "title": "Senate Leader Stewart-Cousins Dies at 76, Break-Ins Probed, Power Returning",
+     "bundle_title": "Senate Leader Stewart-Cousins Dies at 76, Break-Ins Probed, Power Returning",
+     "source": "network-bundle",
+     "bundle_folder": "/home/hatch/workspace/podcast-network/archive/briefing/2026-11-28-ep83",
+     "audio_local_path": "/home/hatch/workspace/podcast-network/archive/briefing/2026-11-28-ep83/audio.mp3",
+     "audio_bytes": 2849406,
+     "duration_seconds": 353,
+     "duration": "00:05:53",
+     "duration_source": "bundle-metadata",
+     "date": "2026-11-28",
+     "feed_match": false,
+     "status_raw": "In production Nov 28, 2026.",
+     "description": "Senate Majority Leader Andrea Stewart-Cousins, the first woman and the first person of color to lead the New York State Senate, has died at 76. At least five small businesses across Westchester and Putnam counties were broken into in one early-morning string on Wednesday, and it is still unclear whether the incidents are connected. And power crews are pushing restoration through the weekend after the Thanksgiving storm left tens of thousands of Hudson Valley and Catskills homes in the dark.\n\n0:00 Andrea Stewart-Cousins, Senate Majority Leader, dies at 76\n2:52 Five Westchester and Putnam businesses broken into in one morning\n4:08 Power restoration pushes into the weekend after the Thanksgiving storm\n\n## Stories and sources\n\n- Andrea Stewart-Cousins dies at 76: reporting from lohud and the USA Today Network (November 27, 2026), and the statement from Governor Kathy Hochul, governor.ny.gov (November 27, 2026).\n- Westchester and Putnam break-ins: RFTUV's own reporting by Mara Quinn, \"Early-Morning Break-Ins Hit at Least Five Businesses in Westchester and Putnam\" (November 27, 2026), and News 12 Westchester/Hudson Valley (November 25, 2026).\n- Storm restoration: WAMC Northeast Public Radio (November 27, 2026), Radio Catskill (November 27, 2026), and NYSEG's Brewster division restoration release (November 27, 2026).",
+     "description_source": "shownotes",
+     "guid": "c34b81fd-1da9-50fb-9641-c51db695c03e",
+     "guid_source": "provisional",
+     "pubDate": "Sat, 28 Nov 2026 12:00:00 +0000",
+     "pubDate_derived": true,
+     "include_in_feed": true,
+     "asset_name": "ep083.mp3",
+     "enclosure_url": "https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-briefing/ep083.mp3",
+     "artwork_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/ep083.jpg",
+     "transcript_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/briefing/ep083.txt"
     }
    ]
   },

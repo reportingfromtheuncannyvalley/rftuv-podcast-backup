@@ -5,7 +5,7 @@
     <link>https://rftuv.ai</link>
     <description>The RFTUV Briefing is a short AI news and tech news podcast from Reporting from the Uncanny Valley (RFTUV), built from reporting and analysis at rftuv.ai. In a few minutes: what changed, why it matters, and what to watch next, in plain language. A quick briefing on artificial intelligence, technology, culture, and power, reported by humans.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 27 Nov 2026 23:43:05 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 14:46:18 +0000</lastBuildDate>
     <generator>RFTUV Backup Feed Generator</generator>
     <atom:link href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/feeds/briefing.xml" rel="self" type="application/rss+xml" />
     <itunes:author>The RFTUV Briefing</itunes:author>
@@ -20,6 +20,29 @@
     <podcast:guid>dd1b915a-98c8-59c0-a2ce-b5f61f5255a9</podcast:guid>
     <podcast:locked owner="willowbrookandmonarch@gmail.com">yes</podcast:locked>
     <podcast:medium>podcast</podcast:medium>
+    <item>
+      <title>Senate Leader Stewart-Cousins Dies at 76, Break-Ins Probed, Power Returning</title>
+      <description>Senate Majority Leader Andrea Stewart-Cousins, the first woman and the first person of color to lead the New York State Senate, has died at 76. At least five small businesses across Westchester and Putnam counties were broken into in one early-morning string on Wednesday, and it is still unclear whether the incidents are connected. And power crews are pushing restoration through the weekend after the Thanksgiving storm left tens of thousands of Hudson Valley and Catskills homes in the dark.
+
+0:00 Andrea Stewart-Cousins, Senate Majority Leader, dies at 76
+2:52 Five Westchester and Putnam businesses broken into in one morning
+4:08 Power restoration pushes into the weekend after the Thanksgiving storm
+
+## Stories and sources
+
+- Andrea Stewart-Cousins dies at 76: reporting from lohud and the USA Today Network (November 27, 2026), and the statement from Governor Kathy Hochul, governor.ny.gov (November 27, 2026).
+- Westchester and Putnam break-ins: RFTUV's own reporting by Mara Quinn, "Early-Morning Break-Ins Hit at Least Five Businesses in Westchester and Putnam" (November 27, 2026), and News 12 Westchester/Hudson Valley (November 25, 2026).
+- Storm restoration: WAMC Northeast Public Radio (November 27, 2026), Radio Catskill (November 27, 2026), and NYSEG's Brewster division restoration release (November 27, 2026).</description>
+      <pubDate>Sat, 28 Nov 2026 12:00:00 +0000</pubDate>
+      <guid isPermaLink="false">c34b81fd-1da9-50fb-9641-c51db695c03e</guid>
+      <enclosure url="https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-briefing/ep083.mp3" length="2849406" type="audio/mpeg" />
+      <itunes:duration>00:05:53</itunes:duration>
+      <itunes:episode>83</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/ep083.jpg" />
+      <podcast:transcript url="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/briefing/ep083.txt" type="text/plain" />
+    </item>
     <item>
       <title>California Sues OpenAI, Australia Prices Platform Harm, and Thanksgiving Rain</title>
       <description>Title: California Sues OpenAI, Australia Prices Platform Harm, and Thanksgiving Rain
