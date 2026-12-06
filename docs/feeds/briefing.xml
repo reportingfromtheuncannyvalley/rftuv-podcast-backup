@@ -5,7 +5,7 @@
     <link>https://rftuv.ai</link>
     <description>The RFTUV Briefing is a short AI news and tech news podcast from Reporting from the Uncanny Valley (RFTUV), built from reporting and analysis at rftuv.ai. In a few minutes: what changed, why it matters, and what to watch next, in plain language. A quick briefing on artificial intelligence, technology, culture, and power, reported by humans.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 16:55:29 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 16:42:03 +0000</lastBuildDate>
     <generator>RFTUV Backup Feed Generator</generator>
     <atom:link href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/feeds/briefing.xml" rel="self" type="application/rss+xml" />
     <itunes:author>The RFTUV Briefing</itunes:author>
@@ -20,6 +20,44 @@
     <podcast:guid>dd1b915a-98c8-59c0-a2ce-b5f61f5255a9</podcast:guid>
     <podcast:locked owner="willowbrookandmonarch@gmail.com">yes</podcast:locked>
     <podcast:medium>podcast</podcast:medium>
+    <item>
+      <title>Beacon Court Update, School Scores, and a Hotel Sale</title>
+      <description>December 3, 2026 edition, released later. Host: Noel.
+
+Microsoft's Security Research team published findings on December first about a real intrusion at an internet service provider running Linux. The service provider was not named in the report, and the environment was not a honeypot or a test setup. The compromise took place on live production infrastructure.
+
+In Dutchess County Court in Poughkeepsie, a hearing on Tuesday, December first brought updates in a case involving a retired Beacon police officer.
+
+June Mercer reported on New York State's twenty twenty-five to twenty-six public school report cards for Reporting from the Uncanny Valley, drawing on State Education Department data. As you hear these numbers, keep in mind that proficiency rates describe students who took the exams, not the full enrolled population.
+
+The Hyatt Place Poughkeepsie sold for twelve point two million dollars. The hotel is at twenty-one sixty-five South Road off Route nine in Poughkeepsie. It was built in twenty nineteen and has ninety-three rooms and suites. The property runs to twenty-five thousand square feet across a three-acre site. Onsite parking, an indoor pool, a fitness center, and event space are part of the property.
+
+The Federal Communications Commission set December fourth as the comment deadline on Verizon's proposal to phase out its copper network. That date applies to public comment filings, not a service cutoff. Reporting from the Uncanny Valley has a guide to the filing process on the site.
+
+## Sources
+
+- Microsoft Security Research
+- The Highlands Current — Jeff Simms
+- NYSED — Red Hook
+- NYSED — Rhinebeck
+- NYSED — New York State
+- Marcus &amp; Millichap release — Publicnow syndication
+- FCC public notice DA26-1249
+- RFTUV — landline comment guide
+
+## Correction
+
+Red Hook grade-five science proficiency53% versus same-grade statewide45%; earlier comparison to combined grades-five-and-eight54% was incorrect. Grade-eight district science remains suppressed.</description>
+      <pubDate>Sun, 06 Dec 2026 04:26:53 +0000</pubDate>
+      <guid isPermaLink="false">8d8928d2-85b8-4723-a91c-04e03eee51c9</guid>
+      <enclosure url="https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-briefing/ep089.mp3" length="2885805" type="audio/mpeg" />
+      <itunes:duration>00:06:00</itunes:duration>
+      <itunes:episode>89</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/ep089.jpg" />
+      <podcast:transcript url="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/briefing/ep089.txt" type="text/plain" />
+    </item>
     <item>
       <title>Pawling's Last-Second Title, Kingston's Neighbor Grants, Dutchess Childcare Seats</title>
       <description>Pawling beat defending champion Morrisville-Eaton 22 to 20 at Vestal on Friday, scoring the tying touchdown and the winning two-point conversion in the final thirty seconds to take the New York State eight-man championship and finish 11 and 0. In Kingston, a participatory grant fund designed by eighteen residents and decided by a circle of neighbors opens its second cycle in January. And Dutchess County, one of three counties in the state's First 3 NY pilot, has more than twenty million dollars a year committed to new childcare seats and is asking parents where the need is.

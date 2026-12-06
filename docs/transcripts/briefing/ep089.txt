@@ -1,0 +1,39 @@
+This is The Daily Brief from Reporting from the Uncanny Valley. I'm Noel. This is a delayed December third edition.
+
+Microsoft's Security Research team published findings on December first about a real intrusion at an internet service provider running Linux. The service provider was not named in the report, and the environment was not a honeypot or a test setup. The compromise took place on live production infrastructure.
+
+Working from the first recovered attacker command on record, investigators traced a sequence of activity that followed. Subscriber records were queried about seven minutes after that first recovered command. Microsoft did not disclose the provider's subscriber count or the date of the intrusion. Web shells appeared on three peer servers within thirteen minutes of that command. That thirteen-minute window runs from the first command investigators were able to document, not from the moment of initial access to the network. Web shells are pieces of code that let an attacker run commands on a compromised machine through its web server.
+
+Microsoft linked the attacker's infrastructure to a tool called the CyberStrikeAI console and assessed that artificial intelligence provided assistance in carrying out the operation. The research does not establish full autonomy. Microsoft also identified seven other intrusions showing similar patterns. Among those seven, no shared infrastructure was identified, though that finding is not proof that none existed. Microsoft has not confirmed a common campaign connecting the incidents.
+
+Ellis Ward covered the Microsoft Security Blog post for Reporting from the Uncanny Valley. The intrusion at the service provider is documented and notable in its own right. What the evidence does not support is reading the seven additional intrusions as confirmed participants in a single AI-directed campaign, or as proof of a confirmed common operation.
+
+In Dutchess County Court in Poughkeepsie, a hearing on Tuesday, December first brought updates in a case involving a retired Beacon police officer.
+
+Irizarry did not appear at the hearing.
+
+Edison Irizarry, who served on the Beacon force for seventeen years and retired in twenty twenty-one, is charged with second-degree murder in the death of his roommate, Casey Cuddy. Cuddy was fifty-eight years old and worked as a psychiatric nurse. He died on July twenty-first, twenty twenty-five. After the incident, Irizarry called nine-one-one and told dispatchers he had shot Cuddy. He has been held without bail since his arrest. He has pleaded not guilty. The charge remains an allegation.
+
+Because of his former status as a Beacon officer, the New York State Police assumed responsibility for the investigation.
+
+At the hearing, defense attorney Alex Rosen told the court he hopes to submit a mitigation report to the judge soon. Judge Jessica Segal said reviewing such a report could help potentially resolve the case. Mitigation reports can include personal history, background, or circumstantial context that informs sentencing or plea discussions. No plea agreement has been reported.
+
+Both sides have retained mental health experts. The defense submitted a confidential psychiatric evaluation last summer, the contents of which have not been disclosed. Prosecutors were in the process of preparing their own evaluation. The next court date is set for January twenty-first. Jeff Simms reported on the case for the Highlands Current.
+
+June Mercer reported on New York State's twenty twenty-five to twenty-six public school report cards for Reporting from the Uncanny Valley, drawing on State Education Department data. As you hear these numbers, keep in mind that proficiency rates describe students who took the exams, not the full enrolled population.
+
+In Rhinebeck, among grades three through eight, sixty-eight percent of test takers were proficient in English and seventy-four percent in math. Ten percent went untested in English; thirteen percent in math. For grades five and eight science specifically, Rhinebeck reached eighty-two percent proficiency, with seventeen percent of students untested.
+
+Red Hook's grades three through eight came in at fifty-four percent in English and sixty-seven percent in math. Within the English language arts results for grades three through eight, the untested share in Red Hook is considerably larger. Thirty-one percent of students in those grades did not sit for the English exam. In grade seven, roughly half went untested. In grade eight, sixty-one percent were untested. Of the forty-seven eighth graders who took the English exam, twenty-nine were proficient, a rate of sixty-two percent.
+
+Statewide, grades three through eight, New York students reached forty-eight percent proficient in English and fifty-eight percent in math.
+
+A correction to our earlier science comparison: Red Hook's grade five proficiency was fifty-three percent. The same-grade statewide rate was forty-five percent. Our article compared that district result to a fifty-four percent state figure combining grades five and eight, and incorrectly treated Red Hook as an exception. Comparing the same grade puts Red Hook above the state rate. Red Hook's grade eight science data is suppressed and was not published.
+
+The Hyatt Place Poughkeepsie sold for twelve point two million dollars. The hotel is at twenty-one sixty-five South Road off Route nine in Poughkeepsie. It was built in twenty nineteen and has ninety-three rooms and suites. The property runs to twenty-five thousand square feet across a three-acre site. Onsite parking, an indoor pool, a fitness center, and event space are part of the property.
+
+Marcus and Millichap brokered the transaction. Jerry Swon, working from the firm's New York City office, marketed the property on behalf of the seller and also identified and secured the buyer on the other side. Both parties are private investors; neither was publicly named in connection with the sale. Mara Quinn reported the deal for Reporting from the Uncanny Valley, drawing on a Marcus and Millichap broker release.
+
+The Federal Communications Commission set December fourth as the comment deadline on Verizon's proposal to phase out its copper network. That date applies to public comment filings, not a service cutoff. Reporting from the Uncanny Valley has a guide to the filing process on the site.
+
+That's The Daily Brief from Reporting from the Uncanny Valley. I'm Noel. Thanks for listening.

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-11-28T16:55:16.191922+00:00",
+ "generated": "2026-12-06T16:39:58.361899+00:00",
  "audio_host": "github-releases",
  "shows": [
   {
@@ -25,7 +25,7 @@
    "release_tag": "audio-briefing",
    "feed_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/feeds/briefing.xml",
    "artwork_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/cover.jpg",
-   "rebel_published_count": 35,
+   "rebel_published_count": 36,
    "episodes": [
     {
      "episode_number": 36,
@@ -2354,6 +2354,33 @@
      "enclosure_url": "https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-briefing/ep084.mp3",
      "artwork_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/ep084.jpg",
      "transcript_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/briefing/ep084.txt"
+    },
+    {
+     "episode_number": 89,
+     "production_episode_number": 89,
+     "title": "Beacon Court Update, School Scores, and a Hotel Sale",
+     "bundle_title": "Beacon Court Update, School Scores, and a Hotel Sale",
+     "source": "network-bundle",
+     "bundle_folder": "/home/hatch/workspace/podcast-network/archive/briefing/2026-12-03-ep89",
+     "audio_local_path": "/home/hatch/workspace/podcast-network/archive/briefing/2026-12-03-ep89/audio.mp3",
+     "audio_bytes": 2885805,
+     "duration_seconds": 360,
+     "duration": "00:06:00",
+     "duration_source": "bundle-metadata",
+     "date": "2026-12-03",
+     "feed_match": false,
+     "status_raw": "released_rebel_pending_backup_feed",
+     "description": "December 3, 2026 edition, released later. Host: Noel.\n\nMicrosoft's Security Research team published findings on December first about a real intrusion at an internet service provider running Linux. The service provider was not named in the report, and the environment was not a honeypot or a test setup. The compromise took place on live production infrastructure.\n\nIn Dutchess County Court in Poughkeepsie, a hearing on Tuesday, December first brought updates in a case involving a retired Beacon police officer.\n\nJune Mercer reported on New York State's twenty twenty-five to twenty-six public school report cards for Reporting from the Uncanny Valley, drawing on State Education Department data. As you hear these numbers, keep in mind that proficiency rates describe students who took the exams, not the full enrolled population.\n\nThe Hyatt Place Poughkeepsie sold for twelve point two million dollars. The hotel is at twenty-one sixty-five South Road off Route nine in Poughkeepsie. It was built in twenty nineteen and has ninety-three rooms and suites. The property runs to twenty-five thousand square feet across a three-acre site. Onsite parking, an indoor pool, a fitness center, and event space are part of the property.\n\nThe Federal Communications Commission set December fourth as the comment deadline on Verizon's proposal to phase out its copper network. That date applies to public comment filings, not a service cutoff. Reporting from the Uncanny Valley has a guide to the filing process on the site.\n\n## Sources\n\n- Microsoft Security Research\n- The Highlands Current \u2014 Jeff Simms\n- NYSED \u2014 Red Hook\n- NYSED \u2014 Rhinebeck\n- NYSED \u2014 New York State\n- Marcus & Millichap release \u2014 Publicnow syndication\n- FCC public notice DA26-1249\n- RFTUV \u2014 landline comment guide\n\n## Correction\n\nRed Hook grade-five science proficiency53% versus same-grade statewide45%; earlier comparison to combined grades-five-and-eight54% was incorrect. Grade-eight district science remains suppressed.",
+     "description_source": "shownotes",
+     "guid": "8d8928d2-85b8-4723-a91c-04e03eee51c9",
+     "guid_source": "rebel",
+     "pubDate": "Sun, 06 Dec 2026 04:26:53 +0000",
+     "pubDate_derived": false,
+     "include_in_feed": true,
+     "asset_name": "ep089.mp3",
+     "enclosure_url": "https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-briefing/ep089.mp3",
+     "artwork_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/ep089.jpg",
+     "transcript_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/briefing/ep089.txt"
     }
    ]
   },
