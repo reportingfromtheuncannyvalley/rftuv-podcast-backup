@@ -5,7 +5,7 @@
     <link>https://rftuv.ai</link>
     <description>The RFTUV Briefing is a short AI news and tech news podcast from Reporting from the Uncanny Valley (RFTUV), built from reporting and analysis at rftuv.ai. In a few minutes: what changed, why it matters, and what to watch next, in plain language. A quick briefing on artificial intelligence, technology, culture, and power, reported by humans.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 16:42:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:28:51 +0000</lastBuildDate>
     <generator>RFTUV Backup Feed Generator</generator>
     <atom:link href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/feeds/briefing.xml" rel="self" type="application/rss+xml" />
     <itunes:author>The RFTUV Briefing</itunes:author>
@@ -20,6 +20,31 @@
     <podcast:guid>dd1b915a-98c8-59c0-a2ce-b5f61f5255a9</podcast:guid>
     <podcast:locked owner="willowbrookandmonarch@gmail.com">yes</podcast:locked>
     <podcast:medium>podcast</podcast:medium>
+    <item>
+      <title>AOC Takes Schumer's Race, Hochul Taxes the Top for Child Care</title>
+      <description>The Daily Brief — evening edition, Tuesday, December 8, 2026. Host: Noel.
+
+Governor Kathy Hochul proposes a Fair Share for Universal Child Care Fund, funded by a one-point corporate tax increase on businesses with more than ten million dollars in taxable income and a ten percent withholding on the pass-through entity tax for the highest earners. Alexandria Ocasio-Cortez announces she will run for Chuck Schumer's Senate seat in twenty twenty-eight, a decision that effectively takes a presidential campaign off the table. In Dutchess County, a calmer Tuesday follows Monday night's wind.
+
+## Sources
+
+- Governor Kathy Hochul, op-ed proposing the Fair Share for Universal Child Care Fund, New York Post, December 7, 2026
+- Associated Press, reporting on Governor Hochul's child care funding proposal — https://apnews.com/article/hochul-mamdani-taxes-child-care-f02eddb22d1b83266b367c2e84db4801
+- Associated Press, reporting on Alexandria Ocasio-Cortez's Senate campaign and endorsements — https://apnews.com/article/alexandria-ocasiocortez-schumer-progressive-2028-senate-aoc-0f3eb6e13ac03d44ccf60da3d29a751c
+- USA TODAY, "Alexandria Ocasio-Cortez will run for Senate in 2028 to replace Schumer" — https://www.usatoday.com/story/news/politics/2026/12/08/alexandria-ocasio-cortez-senate-run-schumer/93142070007/
+- National Weather Service, Albany — Wind Advisory, December 7, 2026 — https://forecast.weather.gov/showsigwx.php?firewxzone=NYZ208&amp;lat=42.66&amp;local_place1=Albany+NY&amp;lon=-73.81&amp;product1=Wind+Advisory&amp;warncounty=NYC001&amp;warnzone=NYZ052
+- National Weather Service, Albany — forecast for Western Dutchess, December 8, 2026 — https://forecast.weather.gov/product.php?format=txt&amp;glossary=0&amp;issuedby=ALY&amp;product=AFM&amp;site=JKL&amp;version=1
+- The Journal News (lohud) — wind and outage reporting, December 7, 2026</description>
+      <pubDate>Wed, 09 Dec 2026 00:15:49 GMT</pubDate>
+      <guid isPermaLink="false">6d1ace9c-b676-481a-ae69-68a8f8cd9caf</guid>
+      <enclosure url="https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-briefing/ep090.mp3" length="5540862" type="audio/mpeg" />
+      <itunes:duration>00:05:45</itunes:duration>
+      <itunes:episode>90</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/ep090.jpg" />
+      <podcast:transcript url="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/briefing/ep090.txt" type="text/plain" />
+    </item>
     <item>
       <title>Beacon Court Update, School Scores, and a Hotel Sale</title>
       <description>December 3, 2026 edition, released later. Host: Noel.

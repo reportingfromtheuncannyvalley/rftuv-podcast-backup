@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-06T16:39:58.361899+00:00",
+ "generated": "2026-12-09T00:17:46.469761+00:00",
  "audio_host": "github-releases",
  "shows": [
   {
@@ -25,7 +25,7 @@
    "release_tag": "audio-briefing",
    "feed_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/feeds/briefing.xml",
    "artwork_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/cover.jpg",
-   "rebel_published_count": 36,
+   "rebel_published_count": 37,
    "episodes": [
     {
      "episode_number": 36,
@@ -2381,6 +2381,33 @@
      "enclosure_url": "https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-briefing/ep089.mp3",
      "artwork_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/ep089.jpg",
      "transcript_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/briefing/ep089.txt"
+    },
+    {
+     "episode_number": 90,
+     "production_episode_number": 90,
+     "title": "AOC Takes Schumer's Race, Hochul Taxes the Top for Child Care",
+     "bundle_title": "AOC Takes Schumer's Race, Hochul Taxes the Top for Child Care",
+     "source": "network-bundle",
+     "bundle_folder": "/home/hatch/workspace/podcast-network/archive/briefing/2026-12-08-ep90",
+     "audio_local_path": "/home/hatch/workspace/podcast-network/archive/briefing/2026-12-08-ep90/audio.mp3",
+     "audio_bytes": 5540862,
+     "duration_seconds": 345,
+     "duration": "00:05:45",
+     "duration_source": "bundle-metadata",
+     "date": "2026-12-08",
+     "feed_match": false,
+     "status_raw": "produced_bundled_pending_rebel_release",
+     "description": "The Daily Brief \u2014 evening edition, Tuesday, December 8, 2026. Host: Noel.\n\nGovernor Kathy Hochul proposes a Fair Share for Universal Child Care Fund, funded by a one-point corporate tax increase on businesses with more than ten million dollars in taxable income and a ten percent withholding on the pass-through entity tax for the highest earners. Alexandria Ocasio-Cortez announces she will run for Chuck Schumer's Senate seat in twenty twenty-eight, a decision that effectively takes a presidential campaign off the table. In Dutchess County, a calmer Tuesday follows Monday night's wind.\n\n## Sources\n\n- Governor Kathy Hochul, op-ed proposing the Fair Share for Universal Child Care Fund, New York Post, December 7, 2026\n- Associated Press, reporting on Governor Hochul's child care funding proposal \u2014 https://apnews.com/article/hochul-mamdani-taxes-child-care-f02eddb22d1b83266b367c2e84db4801\n- Associated Press, reporting on Alexandria Ocasio-Cortez's Senate campaign and endorsements \u2014 https://apnews.com/article/alexandria-ocasiocortez-schumer-progressive-2028-senate-aoc-0f3eb6e13ac03d44ccf60da3d29a751c\n- USA TODAY, \"Alexandria Ocasio-Cortez will run for Senate in 2028 to replace Schumer\" \u2014 https://www.usatoday.com/story/news/politics/2026/12/08/alexandria-ocasio-cortez-senate-run-schumer/93142070007/\n- National Weather Service, Albany \u2014 Wind Advisory, December 7, 2026 \u2014 https://forecast.weather.gov/showsigwx.php?firewxzone=NYZ208&lat=42.66&local_place1=Albany+NY&lon=-73.81&product1=Wind+Advisory&warncounty=NYC001&warnzone=NYZ052\n- National Weather Service, Albany \u2014 forecast for Western Dutchess, December 8, 2026 \u2014 https://forecast.weather.gov/product.php?format=txt&glossary=0&issuedby=ALY&product=AFM&site=JKL&version=1\n- The Journal News (lohud) \u2014 wind and outage reporting, December 7, 2026",
+     "description_source": "shownotes",
+     "guid": "6d1ace9c-b676-481a-ae69-68a8f8cd9caf",
+     "guid_source": "rebel",
+     "pubDate": "Wed, 09 Dec 2026 00:15:49 GMT",
+     "pubDate_derived": false,
+     "include_in_feed": true,
+     "asset_name": "ep090.mp3",
+     "enclosure_url": "https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-briefing/ep090.mp3",
+     "artwork_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/ep090.jpg",
+     "transcript_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/briefing/ep090.txt"
     }
    ]
   },
