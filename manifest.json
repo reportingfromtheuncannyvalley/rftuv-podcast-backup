@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-09T00:17:46.469761+00:00",
+ "generated": "2026-12-09T02:57:09.392746+00:00",
  "audio_host": "github-releases",
  "shows": [
   {
@@ -4817,6 +4817,33 @@
      "enclosure_url": "https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-dead-air-valley/ep041.mp3",
      "artwork_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/dead-air-valley/ep041.jpg",
      "transcript_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/dead-air-valley/ep041.txt"
+    },
+    {
+     "episode_number": 42,
+     "production_episode_number": 42,
+     "title": "You Have Until January First to See Mohonk\u2019s Gingerbread Airbnbs",
+     "bundle_title": "You Have Until January First to See Mohonk\u2019s Gingerbread Airbnbs",
+     "source": "network-bundle",
+     "bundle_folder": "/home/hatch/workspace/podcast-network/archive/dead-air-valley/2026-12-08-ep42",
+     "audio_local_path": "/home/hatch/workspace/podcast-network/archive/dead-air-valley/2026-12-08-ep42/audio.mp3",
+     "audio_bytes": 15790974,
+     "duration_seconds": 985,
+     "duration": "00:16:25",
+     "duration_source": "bundle-metadata",
+     "date": "2026-12-08",
+     "feed_match": false,
+     "status_raw": "bundled",
+     "description": "Title: You Have Until January First to See Mohonk\u2019s Gingerbread Airbnbs\nDate: Tuesday, December 8, 2026\nHost: Silas Van Wyck\n\nSilas Van Wyck takes up the eleventh Hudson Valley Gingerbread Competition at Mohonk Mountain House in New Paltz: the Mohonk employee team whose gingerbread Airbnbs came with mock real estate listings and took first place in their category, the five named judges and the four criteria the rules page actually lists, the fifteen dollar Gingerbread Pass whose full fee goes to the Regional Food Bank, and the short, scheduled life of a winning gingerbread house, on display at the Mountain House through January first. Produced by Noel.\n\nSources:\n\t\u2022\tSpectrum News, \"Mohonk Mountain House gingerbread competition\" (December 7, 2026): the employee-category winners, the gingerbread Airbnbs and their mock listings, the food bank partnership and the nearly five hundred thousand meals figure attributed to Executive Vice President Bill Fiorivanti, viewing daypasses through December 18.\n\t\u2022\tMohonk Mountain House, Hudson Valley Gingerbread Competition details page: dates, entry terms, categories, judging criteria, prizes, display and pickup schedule.\n\t\u2022\tMohonk Mountain House, Gingerbread Pass page: the fifteen dollar pass, one hundred percent of the fee donated to the Regional Food Bank, the named judges, the 2025 event's fifty thousand dollars.\n\t\u2022\tMohonk Mountain House, 2026 Rules & Guidelines for the Hudson Valley Gingerbread Competition (PDF): competition-day schedule, voting and judging procedure.",
+     "description_source": "shownotes",
+     "guid": "959c4edc-c90b-5110-93e1-c71af548f0c4",
+     "guid_source": "provisional",
+     "pubDate": "Tue, 08 Dec 2026 12:00:00 +0000",
+     "pubDate_derived": true,
+     "include_in_feed": true,
+     "asset_name": "ep042.mp3",
+     "enclosure_url": "https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-dead-air-valley/ep042.mp3",
+     "artwork_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/dead-air-valley/ep042.jpg",
+     "transcript_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/dead-air-valley/ep042.txt"
     }
    ]
   }
