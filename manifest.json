@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-09T16:30:39.574534+00:00",
+  "generated": "2026-12-09T17:32:43.950972+00:00",
   "audio_host": "github-releases",
   "shows": [
     {
@@ -25,7 +25,7 @@
       "release_tag": "audio-briefing",
       "feed_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/feeds/briefing.xml",
       "artwork_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/cover.jpg",
-      "rebel_published_count": 37,
+      "rebel_published_count": 38,
       "episodes": [
         {
           "episode_number": 36,
@@ -2408,6 +2408,33 @@
           "enclosure_url": "https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-briefing/ep090.mp3",
           "artwork_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/ep090.jpg",
           "transcript_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/briefing/ep090.txt"
+        },
+        {
+          "episode_number": 85,
+          "production_episode_number": 85,
+          "title": "Your Town Banned Data Centers. This One Is Sized to Walk Past the Ban.",
+          "bundle_title": "Your Town Banned Data Centers. This One Is Sized to Walk Past the Ban.",
+          "source": "network-bundle",
+          "bundle_folder": "/home/hatch/workspace/podcast-network/archive/briefing/2026-12-09-ep85",
+          "audio_local_path": "/home/hatch/workspace/podcast-network/archive/briefing/2026-12-09-ep85/audio.mp3",
+          "audio_bytes": 6044670,
+          "duration_seconds": 376,
+          "duration": "00:06:16",
+          "duration_source": "bundle-metadata",
+          "date": "2026-12-09",
+          "feed_match": false,
+          "status_raw": "bundle_ready_qa_passed",
+          "description": "The Daily Brief \u2014 midday edition, Wednesday, December 9, 2026. Host: Noel.\n\nA developer proposes a forty nine point five megawatt data center in a vacant former IBM building at iPark 84 in East Fishkill, half a megawatt below the state threshold that pauses permit review, and argues it fits the carve out in the town's moratorium. The town has not confirmed that claim, and a public hearing comes first. Dutchess County adopts its seven hundred twenty two point eight million dollar budget for twenty twenty seven. And in Plattekill, State Police confirm one person died in a house fire, with identification still pending.\n\n## Sources\n\n- WAMC, \"A data center proposal in East Fishkill could test citizens' tolerance of smaller-scale proposals\", December 7, 2026 \u2014 https://www.wamc.org/news/2026-12-07/a-data-center-proposal-in-east-fishkill-could-test-citizens-tolerance-of-smaller-scale-proposals\n- Data Center Signal, \"East Fishkill data center proposed at former IBM campus despite town moratorium\", December 6, 2026 \u2014 https://datacentersignal.com/clip/d8bc1779-b91d-43c0-b5ea-1cb7bbf4430e?utm_source=facebook&utm_medium=signal-share&utm_campaign=clip&utm_content=d8bc1779-b91d-43c0-b5ea-1cb7bbf4430e\n- RFTUV, Callahan Blackwood, \"A 49.5-Megawatt Data Center at iPark 84 Tests East Fishkill's Moratorium and the State's 50-Megawatt Line\", December 8, 2026\n- RFTUV, June Mercer, \"Update: They Are Calling It a Loophole Now. The iPark 84 Data Center Still Has No Town Ruling.\", December 9, 2026\n- Dutchess County Executive's Office, \"2027 County Budget Adopted\", December 8, 2026 \u2014 https://www.dutchessny.gov/Departments/County-Executive/47732.htm\n- RFTUV, Mara Quinn, \"Your County Tax Rate Just Fell. Your Sales Tax Is Going Up. Dutchess Adopts Its $722.8 Million Budget.\", December 9, 2026\n- Times Herald-Record, \"One dead in Plattekill house fire believed to be intentionally set\", December 8, 2026, reporting New York State Police \u2014 https://www.recordonline.com/story/news/2026/12/08/man-dies-after-setting-fire-to-plattekill-home-barricading-himself-inside-nysp/93148730007/\n- RFTUV Blotter, June Mercer, December 8, 2026 (Plattekill item, citing the Times Herald-Record and New York State Police)",
+          "description_source": "shownotes",
+          "guid": "871b6c11-66fb-4d70-888e-ab1788911b3c",
+          "guid_source": "rebel",
+          "pubDate": "Wed, 09 Dec 2026 17:29:58 GMT",
+          "pubDate_derived": true,
+          "include_in_feed": true,
+          "asset_name": "ep085.mp3",
+          "enclosure_url": "https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-briefing/ep085.mp3",
+          "artwork_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/ep085.jpg",
+          "transcript_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/briefing/ep085.txt"
         }
       ]
     },

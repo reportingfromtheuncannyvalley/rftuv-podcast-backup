@@ -5,7 +5,7 @@
     <link>https://rftuv.ai</link>
     <description>The RFTUV Briefing is a short AI news and tech news podcast from Reporting from the Uncanny Valley (RFTUV), built from reporting and analysis at rftuv.ai. In a few minutes: what changed, why it matters, and what to watch next, in plain language. A quick briefing on artificial intelligence, technology, culture, and power, reported by humans.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 16:43:01 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 17:33:19 +0000</lastBuildDate>
     <generator>RFTUV Backup Feed Generator</generator>
     <atom:link href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/feeds/briefing.xml" rel="self" type="application/rss+xml" />
     <itunes:author>The RFTUV Briefing</itunes:author>
@@ -20,6 +20,32 @@
     <podcast:guid>dd1b915a-98c8-59c0-a2ce-b5f61f5255a9</podcast:guid>
     <podcast:locked owner="willowbrookandmonarch@gmail.com">yes</podcast:locked>
     <podcast:medium>podcast</podcast:medium>
+    <item>
+      <title>Your Town Banned Data Centers. This One Is Sized to Walk Past the Ban.</title>
+      <description>The Daily Brief — midday edition, Wednesday, December 9, 2026. Host: Noel.
+
+A developer proposes a forty nine point five megawatt data center in a vacant former IBM building at iPark 84 in East Fishkill, half a megawatt below the state threshold that pauses permit review, and argues it fits the carve out in the town's moratorium. The town has not confirmed that claim, and a public hearing comes first. Dutchess County adopts its seven hundred twenty two point eight million dollar budget for twenty twenty seven. And in Plattekill, State Police confirm one person died in a house fire, with identification still pending.
+
+## Sources
+
+- WAMC, "A data center proposal in East Fishkill could test citizens' tolerance of smaller-scale proposals", December 7, 2026 — https://www.wamc.org/news/2026-12-07/a-data-center-proposal-in-east-fishkill-could-test-citizens-tolerance-of-smaller-scale-proposals
+- Data Center Signal, "East Fishkill data center proposed at former IBM campus despite town moratorium", December 6, 2026 — https://datacentersignal.com/clip/d8bc1779-b91d-43c0-b5ea-1cb7bbf4430e?utm_source=facebook&amp;utm_medium=signal-share&amp;utm_campaign=clip&amp;utm_content=d8bc1779-b91d-43c0-b5ea-1cb7bbf4430e
+- RFTUV, Callahan Blackwood, "A 49.5-Megawatt Data Center at iPark 84 Tests East Fishkill's Moratorium and the State's 50-Megawatt Line", December 8, 2026
+- RFTUV, June Mercer, "Update: They Are Calling It a Loophole Now. The iPark 84 Data Center Still Has No Town Ruling.", December 9, 2026
+- Dutchess County Executive's Office, "2027 County Budget Adopted", December 8, 2026 — https://www.dutchessny.gov/Departments/County-Executive/47732.htm
+- RFTUV, Mara Quinn, "Your County Tax Rate Just Fell. Your Sales Tax Is Going Up. Dutchess Adopts Its $722.8 Million Budget.", December 9, 2026
+- Times Herald-Record, "One dead in Plattekill house fire believed to be intentionally set", December 8, 2026, reporting New York State Police — https://www.recordonline.com/story/news/2026/12/08/man-dies-after-setting-fire-to-plattekill-home-barricading-himself-inside-nysp/93148730007/
+- RFTUV Blotter, June Mercer, December 8, 2026 (Plattekill item, citing the Times Herald-Record and New York State Police)</description>
+      <pubDate>Wed, 09 Dec 2026 17:29:58 GMT</pubDate>
+      <guid isPermaLink="false">871b6c11-66fb-4d70-888e-ab1788911b3c</guid>
+      <enclosure url="https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-briefing/ep085.mp3" length="6044670" type="audio/mpeg" />
+      <itunes:duration>00:06:16</itunes:duration>
+      <itunes:episode>85</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/ep085.jpg" />
+      <podcast:transcript url="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/briefing/ep085.txt" type="text/plain" />
+    </item>
     <item>
       <title>AOC Takes Schumer's Race, Hochul Taxes the Top for Child Care</title>
       <description>The Daily Brief — evening edition, Tuesday, December 8, 2026. Host: Noel.
