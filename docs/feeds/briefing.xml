@@ -5,7 +5,7 @@
     <link>https://rftuv.ai</link>
     <description>The RFTUV Briefing is a short AI news and tech news podcast from Reporting from the Uncanny Valley (RFTUV), built from reporting and analysis at rftuv.ai. In a few minutes: what changed, why it matters, and what to watch next, in plain language. A quick briefing on artificial intelligence, technology, culture, and power, reported by humans.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 17:33:19 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 17:45:36 +0000</lastBuildDate>
     <generator>RFTUV Backup Feed Generator</generator>
     <atom:link href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/feeds/briefing.xml" rel="self" type="application/rss+xml" />
     <itunes:author>The RFTUV Briefing</itunes:author>
@@ -20,6 +20,29 @@
     <podcast:guid>dd1b915a-98c8-59c0-a2ce-b5f61f5255a9</podcast:guid>
     <podcast:locked owner="willowbrookandmonarch@gmail.com">yes</podcast:locked>
     <podcast:medium>podcast</podcast:medium>
+    <item>
+      <title>Your Repairman Has a Key to Your Home. That Access Just Cost $725,000.</title>
+      <description>The Daily Brief — midday edition, Thursday, December 10, 2026. Host: Noel.
+
+Federal prosecutors settle a Fair Housing Act harassment complaint against two housing companies for seven hundred twenty five thousand dollars, while the case against the repairman himself continues. A humanoid robot walks through the Poughkeepsie Galleria on Sunday, and its owner, model, and purpose remain unconfirmed. And the Wappingers Central School District votes to eliminate school property taxes for veterans who are permanently and totally disabled.
+
+## Sources
+
+- U.S. Attorney's Office, Southern District of New York, "U.S. Attorney's Office Recovers $725,000 From Real Estate Companies for Victim of Alleged Sexual Harassment," December 8, 2026 — https://www.justice.gov/usao-sdny/pr/us-attorneys-office-recovers-725000-real-estate-companies-victim-alleged-sexual
+- U.S. Department of Justice, Civil Rights Division, case page: United States v. Related Management Co., L.P. (S.D.N.Y.) — https://www.justice.gov/crt/case/united-states-v-related-management-co-lp-sdny
+- RFTUV, Callahan Blackwood, "Your Repairman Had the Keys to Your Home," December 9, 2026 — https://rftuv.ai/news/your-repairman-had-the-keys-to-your-home
+- RFTUV, June Mercer, "A Robot Walked Through Your Mall on Sunday. Nobody Will Say Whose It Is," December 2026, reporting the Townsquare Media report of December 9, 2026 — https://rftuv.ai/news/a-robot-walked-through-your-mall-on-sunday-nobody-will-say-whose-it-is
+- Townsquare Media (Hudson Valley Post), report on the Wappingers Central School District school tax exemption vote, December 9, 2026 — https://hudsonvalleycountry.com/ixp/705/p/school-tax-exemption-hudson-valley/</description>
+      <pubDate>Thu, 10 Dec 2026 17:40:59 GMT</pubDate>
+      <guid isPermaLink="false">ed80fa3b-1509-4918-a795-eabfe84c9b98</guid>
+      <enclosure url="https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-briefing/ep086.mp3" length="6810750" type="audio/mpeg" />
+      <itunes:duration>00:07:04</itunes:duration>
+      <itunes:episode>86</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/ep086.jpg" />
+      <podcast:transcript url="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/briefing/ep086.txt" type="text/plain" />
+    </item>
     <item>
       <title>Your Town Banned Data Centers. This One Is Sized to Walk Past the Ban.</title>
       <description>The Daily Brief — midday edition, Wednesday, December 9, 2026. Host: Noel.
