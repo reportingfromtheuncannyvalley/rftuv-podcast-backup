@@ -5,7 +5,7 @@
     <link>https://rftuv.ai</link>
     <description>The RFTUV Briefing is a short AI news and tech news podcast from Reporting from the Uncanny Valley (RFTUV), built from reporting and analysis at rftuv.ai. In a few minutes: what changed, why it matters, and what to watch next, in plain language. A quick briefing on artificial intelligence, technology, culture, and power, reported by humans.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 13:16:13 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:48:21 +0000</lastBuildDate>
     <generator>RFTUV Backup Feed Generator</generator>
     <atom:link href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/feeds/briefing.xml" rel="self" type="application/rss+xml" />
     <itunes:author>The RFTUV Briefing</itunes:author>
@@ -20,6 +20,31 @@
     <podcast:guid>dd1b915a-98c8-59c0-a2ce-b5f61f5255a9</podcast:guid>
     <podcast:locked owner="willowbrookandmonarch@gmail.com">yes</podcast:locked>
     <podcast:medium>podcast</podcast:medium>
+    <item>
+      <title>Two Jet Teams Own Your August 2027 Weekend. The Wrong Date Is Already in Print.</title>
+      <description>The Daily Brief — midday edition, Friday, December 11, 2026. Host: Noel.
+
+The F-35A Lightning II Demonstration Team joins the Blue Angels at the 2027 New York Air Show in Montgomery on August 28 and 29, 2027, and a wrong date for the show is already in print. Thirteen people injured in the 2023 Wappingers Falls explosion settle their civil lawsuits with Central Hudson, with the exact total not public. And a heating oil scam is working Hudson Valley homeowners through three dollar Facebook ads and Zelle payments.
+
+## Sources
+
+- RFTUV, June Mercer, "Two Jet Teams Now Own Your August 2027 Weekend: The F-35 Joins the Blue Angels in Montgomery," December 10, 2026 — https://rftuv.ai/news/two-jet-teams-now-own-your-august-2027-weekend-the-f-35-joins-the-blue-angels-in-montgomery
+- Hudson Valley Country (Townsquare Media), reporting the Orange County announcement of the F-35A Demonstration Team addition, December 10, 2026 — https://hudsonvalleycountry.com/lighting-demo-team-ny-air-show-2027/
+- RFTUV, June Mercer, "Central Hudson Knew About the Gas Line. Thirteen of Its Neighbors Have Now Settled," December 11, 2026 — https://rftuv.ai/news/central-hudson-knew-about-the-gas-line-thirteen-of-its-neighbors-have-now-settled
+- New York State Department of Public Service, "Major Enforcement Case Resolved: Central Hudson Admits to Regulatory Violation for Natural Gas Explosion in Dutchess County" (PSC Case 24-G-0483) — https://dps.ny.gov/news/major-enforcement-case-resolved-central-hudson-admits-regulatory-violation-natural-gas
+- Associated Press via Claims Journal, report on the November 2, 2023 Wappingers Falls explosion, November 6, 2023 — https://www.claimsjournal.com/news/east/2023/11/06/320281.htm
+- Hudson Valley Country (Townsquare Media), report on the Upstate Energy heating oil scam warning, December 10, 2026 — https://hudsonvalleycountry.com/hudson-valley-heating-oil-scam/
+- RFTUV, Ellis Ward, "That $3 Heating Oil Ad Could Empty Your Account. Check These Five Things First," December 11, 2026 — https://rftuv.ai/news/that-3-heating-oil-ad-could-empty-your-account-check-these-five-things-first</description>
+      <pubDate>Fri, 11 Dec 2026 17:46:36 GMT</pubDate>
+      <guid isPermaLink="false">7db62184-1adb-4d1d-9701-940cc95909ab</guid>
+      <enclosure url="https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-briefing/ep087.mp3" length="7005822" type="audio/mpeg" />
+      <itunes:duration>00:07:16</itunes:duration>
+      <itunes:episode>87</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/ep087.jpg" />
+      <podcast:transcript url="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/briefing/ep087.txt" type="text/plain" />
+    </item>
     <item>
       <title>Your Repairman Has a Key to Your Home. That Access Just Cost $725,000.</title>
       <description>The Daily Brief — midday edition, Thursday, December 10, 2026. Host: Noel.

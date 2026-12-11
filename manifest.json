@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-11T13:13:29.348382+00:00",
+ "generated": "2026-12-11T17:47:57.395572+00:00",
  "audio_host": "github-releases",
  "shows": [
   {
@@ -25,7 +25,7 @@
    "release_tag": "audio-briefing",
    "feed_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/feeds/briefing.xml",
    "artwork_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/cover.jpg",
-   "rebel_published_count": 39,
+   "rebel_published_count": 40,
    "episodes": [
     {
      "episode_number": 36,
@@ -2462,6 +2462,33 @@
      "enclosure_url": "https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-briefing/ep086.mp3",
      "artwork_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/ep086.jpg",
      "transcript_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/briefing/ep086.txt"
+    },
+    {
+     "episode_number": 87,
+     "production_episode_number": 87,
+     "title": "Two Jet Teams Own Your August 2027 Weekend. The Wrong Date Is Already in Print.",
+     "bundle_title": "Two Jet Teams Own Your August 2027 Weekend. The Wrong Date Is Already in Print.",
+     "source": "network-bundle",
+     "bundle_folder": "/home/hatch/workspace/podcast-network/archive/briefing/2026-12-11-ep87",
+     "audio_local_path": "/home/hatch/workspace/podcast-network/archive/briefing/2026-12-11-ep87/audio.mp3",
+     "audio_bytes": 7005822,
+     "duration_seconds": 436,
+     "duration": "00:07:16",
+     "duration_source": "bundle-metadata",
+     "date": "2026-12-11",
+     "feed_match": false,
+     "status_raw": "recorded_qa_passed_pending_rebel_publish",
+     "description": "The Daily Brief \u2014 midday edition, Friday, December 11, 2026. Host: Noel.\n\nThe F-35A Lightning II Demonstration Team joins the Blue Angels at the 2027 New York Air Show in Montgomery on August 28 and 29, 2027, and a wrong date for the show is already in print. Thirteen people injured in the 2023 Wappingers Falls explosion settle their civil lawsuits with Central Hudson, with the exact total not public. And a heating oil scam is working Hudson Valley homeowners through three dollar Facebook ads and Zelle payments.\n\n## Sources\n\n- RFTUV, June Mercer, \"Two Jet Teams Now Own Your August 2027 Weekend: The F-35 Joins the Blue Angels in Montgomery,\" December 10, 2026 \u2014 https://rftuv.ai/news/two-jet-teams-now-own-your-august-2027-weekend-the-f-35-joins-the-blue-angels-in-montgomery\n- Hudson Valley Country (Townsquare Media), reporting the Orange County announcement of the F-35A Demonstration Team addition, December 10, 2026 \u2014 https://hudsonvalleycountry.com/lighting-demo-team-ny-air-show-2027/\n- RFTUV, June Mercer, \"Central Hudson Knew About the Gas Line. Thirteen of Its Neighbors Have Now Settled,\" December 11, 2026 \u2014 https://rftuv.ai/news/central-hudson-knew-about-the-gas-line-thirteen-of-its-neighbors-have-now-settled\n- New York State Department of Public Service, \"Major Enforcement Case Resolved: Central Hudson Admits to Regulatory Violation for Natural Gas Explosion in Dutchess County\" (PSC Case 24-G-0483) \u2014 https://dps.ny.gov/news/major-enforcement-case-resolved-central-hudson-admits-regulatory-violation-natural-gas\n- Associated Press via Claims Journal, report on the November 2, 2023 Wappingers Falls explosion, November 6, 2023 \u2014 https://www.claimsjournal.com/news/east/2023/11/06/320281.htm\n- Hudson Valley Country (Townsquare Media), report on the Upstate Energy heating oil scam warning, December 10, 2026 \u2014 https://hudsonvalleycountry.com/hudson-valley-heating-oil-scam/\n- RFTUV, Ellis Ward, \"That $3 Heating Oil Ad Could Empty Your Account. Check These Five Things First,\" December 11, 2026 \u2014 https://rftuv.ai/news/that-3-heating-oil-ad-could-empty-your-account-check-these-five-things-first",
+     "description_source": "shownotes",
+     "guid": "7db62184-1adb-4d1d-9701-940cc95909ab",
+     "guid_source": "rebel",
+     "pubDate": "Fri, 11 Dec 2026 17:46:36 GMT",
+     "pubDate_derived": false,
+     "include_in_feed": true,
+     "asset_name": "ep087.mp3",
+     "enclosure_url": "https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-briefing/ep087.mp3",
+     "artwork_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/ep087.jpg",
+     "transcript_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/briefing/ep087.txt"
     }
    ]
   },
