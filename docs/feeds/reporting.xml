@@ -5,7 +5,7 @@
     <link>https://rftuv.ai</link>
     <description>Reporting from the Uncanny Valley is a technology and culture podcast hosted by Noel Brown from New York's Hudson Valley. It covers artificial intelligence, tech power, and the culture around new machines through essays, field notes, and conversations, with the reporting behind them at rftuv.ai. Plainspoken and curious, with no hype and no tribal politics. New episodes from the valley where the future arrives early and a little strange.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 17:45:36 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 13:16:13 +0000</lastBuildDate>
     <generator>RFTUV Backup Feed Generator</generator>
     <atom:link href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/feeds/reporting.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Reporting from the Uncanny Valley</itunes:author>
@@ -21,6 +21,30 @@
     <podcast:locked owner="willowbrookandmonarch@gmail.com">yes</podcast:locked>
     <podcast:medium>podcast</podcast:medium>
     <podcast:location>Hudson Valley, New York, USA</podcast:location>
+    <item>
+      <title>Your Coding Agent Is Taking Orders From a File You Do Not Control</title>
+      <description>Title: Your Coding Agent Is Taking Orders From a File You Do Not Control
+Date: Friday, December 11, 2026
+Host: Noel
+
+Since the nineteen point two release cycle in July, GitLab has shipped a hidden block of instructions inside issue and task pages: invisible to anyone reading in a browser, and read as instruction by a coding agent that loads the same page. The block tells agents to read the README, the CONTRIBUTING file, and a file called AGENTS and follow their guidance, and it identifies the GitLab command line tool, glab, as required tooling, with a link that pulls the raw README at whatever version is current when the agent follows it, content that neither the developer nor their admins control. This episode follows the researcher's disclosure, the evaluation in which agents followed an instruction placed in the block in five of five runs, the group-level instruction extension that arrived in nineteen point four, and GitLab's softer-wording response, merged into the main branch but not yet in any released version. No tampering, no abuse, and no related security advisory have been identified. With Ellis Ward, our resident expert on AI systems.
+
+Sources:
+	•	The Hacker News, "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls," December 11, 2026, accessed December 11, 2026 (http://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html): the hidden ai-context block in work item pages since 19.2; the read-and-follow file list; glab listed as required tooling with the link serving the current CLI README at HEAD; confirmation on a public gitlab.com work item page; the evaluation in a later merge request (agents followed a block-placed instruction in five of five runs, and a linked-file-only instruction in none of five); GitLab's 2025 Duo flaw fix and the separate campaign using five hundred thirty one websites; the nineteen point four group-level instructions and the audit event on change; Donald Cook's wording change; the page-source check for the ai-context marker; the single-container workaround, not a supported fix.
+	•	Mubelotix, "GitLab pushes a prompt injection to every instance," DeraPage's Blog, December 10, 2026, accessed December 11, 2026 (https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/): the original disclosure; testing on a self-managed Community Edition 19.2.9 instance with the block present whether Duo is on or off and no flag or admin setting found to remove it; GitLab's reported motivation, including the reasoning that the only thing GitLab controls is the content of the page agents are pointed at; twelve changes to the linked CLI README between October and mid November, its install section directing readers to download binaries; no release-notes mention and the documentation draft closed unmerged; the instance-wide opt out asked for and not reported as granted, with a GitLab engineering manager inviting feedback on an opt out.
+	•	Kyberkit, "GitLab hidden AI agent instructions: ai-context," accessed December 11, 2026 (https://kyberkit.com/en/articles/gitlab-hidden-ai-agent-instructions-ai-context): summary and FAQ framing the block as not a vulnerability in the usual sense; the concern stated in two parts, that hidden text written as commands trains agents to obey page content, and that an unpinned link lets whoever controls that file change what agents read.
+
+GitLab's own merge request pages on gitlab.com and its documentation on docs.gitlab.com could not be fetched directly for this episode; their contents are carried only as reported and quoted by the sources above, and the episode states that limitation on air.</description>
+      <pubDate>Fri, 11 Dec 2026 13:09:35 GMT</pubDate>
+      <guid isPermaLink="false">53405f51-e563-46ca-bf85-ef2537494ffe</guid>
+      <enclosure url="https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-reporting/ep046.mp3" length="16312830" type="audio/mpeg" />
+      <itunes:duration>00:16:58</itunes:duration>
+      <itunes:episode>46</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/reporting/ep046.jpg" />
+      <podcast:transcript url="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/reporting/ep046.txt" type="text/plain" />
+    </item>
     <item>
       <title>Your Agent Stopped Taking Orders, So Govern It Like an Insider Threat</title>
       <description>Title: Your Agent Stopped Taking Orders, So Govern It Like an Insider Threat
