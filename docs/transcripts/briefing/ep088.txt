@@ -1,0 +1,45 @@
+# Transcript — The Daily Brief, Sunday, December 13, 2026, midday edition (Briefing Ep88 production / Episode 98 published)
+
+Production job 95233e3c91a55e2384fab57f76db666e, revision 1. Episode GUID 141339d4-81bb-40b7-b9f5-1c6c41f83d1d. Single segment, speaker labelled from the job manifest; text is the approved script, which independent ASR of the rendered audio matched (see qa_report.md).
+
+## Noel — segment briefing-88-noel
+
+From RFTUV, this is The Daily Brief. I am Noel. It is Sunday, December thirteenth, twenty twenty six, and this is the midday edition.
+
+Coming up: the Texas unemployment portal is still down in a wave of attacks hitting at least seventeen states, and Washington answers with a memo full of deadlines; an ambulance company is laying off eighty five workers in the Capital Region and the Hudson Valley; and Poughkeepsie firefighters save renovations at an old warehouse on North Cherry Street.
+
+The Texas Workforce Commission's portal has been offline for days. The commission calls it a cyber incident. It has not attributed the incident to artificial intelligence, and it has given no restoration date. What it has said is that core functions, including benefit payments, continue.
+
+Five systems are down: Employer Benefit Services, Unemployment Benefits Services, Unemployment Tax Services, Unemployment Tax Registration, and WorkInTexas, the state's job-matching platform. RFTUV's Ellis Ward reported on the outage yesterday, December twelfth.
+
+Texans checking status or requesting a payment can call eight hundred five five eight eight three two one. Those filing a new claim can call eight hundred nine three nine six six three one.
+
+The Associated Press reports the Texas incident is part of a wave affecting at least seventeen states this week.
+
+Governor Wes Moore declared a state of emergency in Maryland on Friday, December eleventh, the first governor in this wave to take that step, according to the Associated Press. Per CNN, Maryland National Guard members who specialize in cybersecurity were deployed to support the state's Office of Security Management, and investigators found a separate flaw in Maryland's Microsoft Windows servers while the original incident was still active.
+
+Moore described the incidents hitting Maryland as coordinated AI-driven cybersecurity incidents, per AFP reporting. That wording is his, and it is the strongest on-record attribution to artificial intelligence by any state official in this wave. Maryland's BEACON unemployment system is temporarily offline in response to the incident. Dinah Winnick, a spokesperson for the Maryland Department of Labor, told CNN that about ninety percent of current claimants submitted their required materials before the system went offline and will receive benefit checks this week. Moore said the portal cannot reopen until the state can be sure it can do so safely and securely.
+
+In South Carolina, the Associated Press reports unauthorized access affected the data of two thousand four hundred people, including full names, partial Social Security numbers, and wage information. A vendor found and fixed the vulnerability, and the system came back online Monday night. In New Jersey, one hundred twelve people had information compromised; bank details were not exposed. Wisconsin took its portal offline as a precaution after learning of the broader attacks. CNN reports the state found no evidence of fraudulent payments, and the portal returned with adjusted hours Friday afternoon.
+
+At the federal level, the Department of Labor says no federal cyber infrastructure was compromised, and its Office of Inspector General is leading an active criminal investigation, per CNN. The FBI declined to comment. Secretary of Labor Keith Sonderling said the incidents underscore the need for states to fully use the cybersecurity resources and technical assistance the department provides.
+
+On Friday, December eleventh, the President signed National Security Presidential Memorandum nineteen, titled Strengthening American Cybersecurity in the Era of Super Intelligence. The memo directs federal agencies on a schedule. Within fifteen days, agencies must designate action officers. Within thirty days, they must inventory their internet-facing systems. Within sixty days, a high-impact risk assessment and a Zero Trust plan. Within ninety days, a comprehensive risk assessment and remediation plan. Within one hundred eighty days, an extended vulnerability analysis. Within twelve months, a roadmap to replace or remove outdated infrastructure. The memo also directs a sixty-day review of whether some federal grant funding to states should be conditioned on basic cybersecurity hygiene. That review is a process, not a rule, and those conditions are not in force.
+
+The memo does not mention unemployment systems, state agencies, or state outages. No documented connection exists between the memo and this week's portal failures.
+
+The federal answer, as of today, is a schedule of deadlines. None of them is a restoration date for a state portal. If your portal is down, keep documenting: the dates you tried, screenshots if you can get them, calls you made and reference numbers you received. The problem is the portal, not you.
+
+The Times Union reported yesterday that eighty five workers in the Capital Region and Hudson Valley are losing their jobs at Ambulnz NY two, an ambulance and medical transport company owned by DocGo, a New York City firm. The layoffs take effect December thirty first.
+
+The figures come from WARN notices the company filed with the state Department of Labor in October, under the Worker Adjustment and Retraining Notification system. Twenty three of those cuts affect the Capital Region, and sixty two are in the Hudson Valley. The notices list thirty six workers at the Newburgh site, twenty in Rensselaer, six in Middletown, four in Beacon, three in Glens Falls, and one in Nyack.
+
+DocGo told the Times Union it submitted paperwork in October to transfer those operations to Alamo Ambulance Service, a Poughkeepsie nonprofit associated with Northwell Health. It says it is working with community and facility partners to limit interruptions. Northwell has not specified which locations or services it would take over, and the notices do not say whether Alamo will offer jobs to any of the workers affected.
+
+DocGo has been shedding businesses and cutting costs amid large losses. It posted an eighteen million dollar loss in the third quarter of twenty twenty six, per its quarterly earnings report.
+
+The notices describe jobs at one company, not the future of every local ambulance service. Residents in these communities have the date, the transfer on file, and the unanswered question of who staffs these runs in January.
+
+On Friday night, December eleventh, City of Poughkeepsie firefighters, assisted by crews from the Arlington and Fairview fire departments, were called to fifteen North Cherry Street just before ten at night. They observed smoke conditions in the four-story brick building, which previously served as a warehouse. The building was under renovation, and Mid Hudson News reports the firefighters saved the renovations. The report does not state a cause, injuries, or the extent of damage. A second life for that old warehouse was underway, and Friday night's crews kept it alive.
+
+That is The Daily Brief for December thirteenth, twenty twenty six. I am Noel. The sources for everything in this episode are listed in the show notes.

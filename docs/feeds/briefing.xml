@@ -5,7 +5,7 @@
     <link>https://rftuv.ai</link>
     <description>The RFTUV Briefing is a short AI news and tech news podcast from Reporting from the Uncanny Valley (RFTUV), built from reporting and analysis at rftuv.ai. In a few minutes: what changed, why it matters, and what to watch next, in plain language. A quick briefing on artificial intelligence, technology, culture, and power, reported by humans.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 17:48:21 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 17:33:01 +0000</lastBuildDate>
     <generator>RFTUV Backup Feed Generator</generator>
     <atom:link href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/feeds/briefing.xml" rel="self" type="application/rss+xml" />
     <itunes:author>The RFTUV Briefing</itunes:author>
@@ -20,6 +20,27 @@
     <podcast:guid>dd1b915a-98c8-59c0-a2ce-b5f61f5255a9</podcast:guid>
     <podcast:locked owner="willowbrookandmonarch@gmail.com">yes</podcast:locked>
     <podcast:medium>podcast</podcast:medium>
+    <item>
+      <title>Your Benefits Portal Is Still Down. Washington Sent Deadlines, Not a Fix.</title>
+      <description>The Daily Brief — midday edition, Sunday, December 13, 2026. Host: Noel.
+
+The Texas unemployment portal is still down in a wave of cyber incidents hitting at least seventeen states, and Maryland's governor has declared a state of emergency, while Washington's answer is NSPM-19, a memo full of deadlines that never mentions the outages. An ambulance company, Ambulnz NY2, is laying off eighty five workers in the Capital Region and the Hudson Valley effective December thirty first, with a transfer to Alamo Ambulance Service on file. And Poughkeepsie firefighters save the renovations at a former warehouse on North Cherry Street.
+
+## Sources
+
+- RFTUV, Ellis Ward, "Your Benefits Portal Is Still Down. Washington's Answer Is a Memo Full of Deadlines.", December 12, 2026 — https://rftuv.ai/news/your-benefits-portal-is-still-down-washingtons-answer-is-a-memo-full-of-deadlines
+- Times Union, report on the Ambulnz NY2 layoffs and the Alamo Ambulance Service transfer paperwork, December 12, 2026, as carried by The Public Briefing — https://thepublicbriefing.com/story/ambulnz-ny2-plans-year-end-closures-affecting-85-workers-including-36--33571e5ef4ad8d7c
+- Mid Hudson News (Todd Bender), report on the December 11 fire at 15 North Cherry Street, Poughkeepsie, via the reporter's Muck Rack index — https://muckrack.com/todd-bender/articles</description>
+      <pubDate>Sun, 13 Dec 2026 17:31:04 GMT</pubDate>
+      <guid isPermaLink="false">18a611db-4fd1-4f4a-adc8-116a4bf87692</guid>
+      <enclosure url="https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-briefing/ep088.mp3" length="7131390" type="audio/mpeg" />
+      <itunes:duration>00:07:24</itunes:duration>
+      <itunes:episode>88</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/ep088.jpg" />
+      <podcast:transcript url="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/briefing/ep088.txt" type="text/plain" />
+    </item>
     <item>
       <title>Two Jet Teams Own Your August 2027 Weekend. The Wrong Date Is Already in Print.</title>
       <description>The Daily Brief — midday edition, Friday, December 11, 2026. Host: Noel.
