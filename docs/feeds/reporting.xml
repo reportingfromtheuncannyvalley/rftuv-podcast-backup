@@ -5,7 +5,7 @@
     <link>https://rftuv.ai</link>
     <description>Reporting from the Uncanny Valley is a technology and culture podcast hosted by Noel Brown from New York's Hudson Valley. It covers artificial intelligence, tech power, and the culture around new machines through essays, field notes, and conversations, with the reporting behind them at rftuv.ai. Plainspoken and curious, with no hype and no tribal politics. New episodes from the valley where the future arrives early and a little strange.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:47:40 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 12:55:03 +0000</lastBuildDate>
     <generator>RFTUV Backup Feed Generator</generator>
     <atom:link href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/feeds/reporting.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Reporting from the Uncanny Valley</itunes:author>
@@ -21,6 +21,32 @@
     <podcast:locked owner="willowbrookandmonarch@gmail.com">yes</podcast:locked>
     <podcast:medium>podcast</podcast:medium>
     <podcast:location>Hudson Valley, New York, USA</podcast:location>
+    <item>
+      <title>Your Server Was Patched. The Intruder Is Still Inside It.</title>
+      <description>Reporting from the Uncanny Valley — Episode 46 (production Ep47) — Monday, December 14, 2026 — 18:45
+
+A server gets patched, the report goes out, and the team marks it resolved. The intruder does not leave. This episode follows the argument, published in War on the Rocks, that artificial intelligence's biggest impact on cyberwarfare could be the part nobody notices, and tests it against the December wave built on NemesIIS and its Artex agent: a patch on December eighth, the first attacks a day later, more than three thousand three hundred servers compromised by Friday, and eighty one government servers reached in under thirteen hours. The mechanism is the point: an agent that copies the machine keys a patch never touches, so the fix changes nothing about access that was already taken. Ellis Ward's analysis grounds the episode, with the GAO's November findings on AI enabled cyberattacks, Brian Harrell's warning about local governments, Jonathan K. Corrado on the shrinking warning window, and Lennart Maschmeyer's counter-reading that the same technology may favour the defence in the long run. The close is operational: what a Hudson Valley town, school district, or water authority should do this week, because the distance between patched and evicted is where the next year of intrusions will live.
+
+## Sources
+
+- "The cyberwar you will never see: AI's biggest impact may be the part that goes unnoticed" — War on the Rocks (argument piece; title and excerpted opening as syndicated). https://warontherocks.com/2026/12/the-cyberwar-you-will-never-see-ais-biggest-impact-may-be-the-part-that-goes-unnoticed/ — Retrieved 2026-12-14.
+- "A new type of autonomous hacker is targeting servers worldwide" — Tomorrow's Affairs, December 13, 2026 (the December NemesIIS / Artex wave; Infrawatch, Huntress, Microsoft, Unit 42 and CERT-EU reporting). https://tomorrowaffairs.com/article/a-new-type-of-autonomous-hacker-is-targeting-servers-worldwide — Retrieved 2026-12-14.
+- "Artificial Intelligence: Actions Needed to Address Commercial Space Companies' Cybersecurity Risks" (GAO-27-108458) — U.S. Government Accountability Office, November 20, 2026. https://www.gao.gov/products/gao-27-108458 — Retrieved 2026-12-14.
+- "Local governments must prepare now for AI cyberattacks" — Brian Harrell, Nextgov, December 7, 2026. https://www.nextgov.com/ideas/2026/12/local-governments-must-prepare-now-ai-cyberattacks/409966/ — Retrieved 2026-12-14.
+- "AI Compresses the Cyber OODA Loop" — Jonathan K. Corrado, RealClearDefense, December 8, 2026. https://www.realcleardefense.com/articles/2026/12/08/ai_compresses_the_cyber_ooda_loop_1153079.html — Retrieved 2026-12-14.
+- "AI's Cyber Revolution Is Here, but Is It the Game Changer We Expected?" — Lennart Maschmeyer, Irregular Warfare Initiative (summarizing his International Security article). https://irregularwarfare.org/articles/ais-cyber-revolution-is-here-but-is-it-the-game-changer-we-expected/ — Retrieved 2026-12-14.
+
+Production note: Reporting from the Uncanny Valley is an AI-assisted production of Willow Brook and Monarch LLC. Script approved for recording by the off-Mac AI approval seat (receipt on file); audio QA passed (independent ASR diff, zero mismatch blocks; silence scan clean).</description>
+      <pubDate>Mon, 14 Dec 2026 12:51:35 GMT</pubDate>
+      <guid isPermaLink="false">edde02b2-34af-4fdb-86cf-a98f4603b564</guid>
+      <enclosure url="https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-reporting/ep047.mp3" length="15771630" type="audio/mpeg" />
+      <itunes:duration>00:18:45</itunes:duration>
+      <itunes:episode>47</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/reporting/ep047.jpg" />
+      <podcast:transcript url="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/reporting/ep047.txt" type="text/plain" />
+    </item>
     <item>
       <title>Your Coding Agent Is Taking Orders From a File You Do Not Control</title>
       <description>Title: Your Coding Agent Is Taking Orders From a File You Do Not Control
