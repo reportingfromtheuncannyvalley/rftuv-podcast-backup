@@ -5,7 +5,7 @@
     <link>https://rftuv.ai</link>
     <description>The RFTUV Briefing is a short AI news and tech news podcast from Reporting from the Uncanny Valley (RFTUV), built from reporting and analysis at rftuv.ai. In a few minutes: what changed, why it matters, and what to watch next, in plain language. A quick briefing on artificial intelligence, technology, culture, and power, reported by humans.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 12:55:03 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 17:36:54 +0000</lastBuildDate>
     <generator>RFTUV Backup Feed Generator</generator>
     <atom:link href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/feeds/briefing.xml" rel="self" type="application/rss+xml" />
     <itunes:author>The RFTUV Briefing</itunes:author>
@@ -20,6 +20,28 @@
     <podcast:guid>dd1b915a-98c8-59c0-a2ce-b5f61f5255a9</podcast:guid>
     <podcast:locked owner="willowbrookandmonarch@gmail.com">yes</podcast:locked>
     <podcast:medium>podcast</podcast:medium>
+    <item>
+      <title>Your Smart Home Went Dark. The Fix Is Already in Your House.</title>
+      <description>The Daily Brief — midday edition, Monday, December 14, 2026. Host: Noel.
+
+Nabu Casa cut Home Assistant Link remote access for every system on Home Assistant 2026.12.1 or older after Trail of Bits disclosed critical vulnerabilities in the orjson library; the fix is the 2026.12.2 update, installed locally after a backup, and Music Assistant and ESPHome need their own separate updates. Rain and gusty winds move through the Hudson Valley today, with the heaviest rain and the strongest gusts tonight. And Dutchess County transit routes C, J, and P are detouring around Washington Street bridge construction, with the Interfaith Tower stops suspended through December 25 and the Mansion Street shelter as the alternate stop.
+
+## Sources
+
+- RFTUV, Ellis Ward, "Your Home Assistant Remote Access Is Off. Here's the Fix.", December 13, 2026 — https://rftuv.ai/news/home-assistant-remote-access-fix
+- National Weather Service, forecast for Poughkeepsie, New York (gridpoint ALY 73,19), generated December 14, 2026 — https://api.weather.gov/gridpoints/ALY/73,19/forecast
+- RFTUV, June Mercer, "If You Ride Routes C, J, or P, Two Washington Street Stops Are Suspended Through Dec. 25", December 13, 2026 — https://rftuv.ai/news/dutchess-county-transit-routes-c-j-p-washington-street-detour
+- Dutchess County Public Transit, Public Alerts — https://www.dutchessny.gov/Departments/Public-Transit/Public-Alerts-Transit.htm</description>
+      <pubDate>Mon, 14 Dec 2026 17:35:34 GMT</pubDate>
+      <guid isPermaLink="false">aafbafb7-06e6-4f6d-920e-d226bf89f6ea</guid>
+      <enclosure url="https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-briefing/ep091.mp3" length="6933630" type="audio/mpeg" />
+      <itunes:duration>00:07:12</itunes:duration>
+      <itunes:episode>91</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/ep091.jpg" />
+      <podcast:transcript url="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/briefing/ep091.txt" type="text/plain" />
+    </item>
     <item>
       <title>Your Benefits Portal Is Still Down. Washington Sent Deadlines, Not a Fix.</title>
       <description>The Daily Brief — midday edition, Sunday, December 13, 2026. Host: Noel.

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-14T12:54:03.230552+00:00",
+ "generated": "2026-12-14T17:36:07.574531+00:00",
  "audio_host": "github-releases",
  "shows": [
   {
@@ -25,7 +25,7 @@
    "release_tag": "audio-briefing",
    "feed_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/feeds/briefing.xml",
    "artwork_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/cover.jpg",
-   "rebel_published_count": 41,
+   "rebel_published_count": 42,
    "episodes": [
     {
      "episode_number": 36,
@@ -2516,6 +2516,33 @@
      "enclosure_url": "https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-briefing/ep088.mp3",
      "artwork_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/ep088.jpg",
      "transcript_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/briefing/ep088.txt"
+    },
+    {
+     "episode_number": 91,
+     "production_episode_number": 91,
+     "title": "Your Smart Home Went Dark. The Fix Is Already in Your House.",
+     "bundle_title": "Your Smart Home Went Dark. The Fix Is Already in Your House.",
+     "source": "network-bundle",
+     "bundle_folder": "/home/hatch/workspace/podcast-network/archive/briefing/2026-12-14-ep91",
+     "audio_local_path": "/home/hatch/workspace/podcast-network/archive/briefing/2026-12-14-ep91/audio.mp3",
+     "audio_bytes": 6933630,
+     "duration_seconds": 432,
+     "duration": "00:07:12",
+     "duration_source": "bundle-metadata",
+     "date": "2026-12-14",
+     "feed_match": false,
+     "status_raw": "recorded_qa_passed_pending_publish",
+     "description": "The Daily Brief — midday edition, Monday, December 14, 2026. Host: Noel.\n\nNabu Casa cut Home Assistant Link remote access for every system on Home Assistant 2026.12.1 or older after Trail of Bits disclosed critical vulnerabilities in the orjson library; the fix is the 2026.12.2 update, installed locally after a backup, and Music Assistant and ESPHome need their own separate updates. Rain and gusty winds move through the Hudson Valley today, with the heaviest rain and the strongest gusts tonight. And Dutchess County transit routes C, J, and P are detouring around Washington Street bridge construction, with the Interfaith Tower stops suspended through December 25 and the Mansion Street shelter as the alternate stop.\n\n## Sources\n\n- RFTUV, Ellis Ward, \"Your Home Assistant Remote Access Is Off. Here's the Fix.\", December 13, 2026 — https://rftuv.ai/news/home-assistant-remote-access-fix\n- National Weather Service, forecast for Poughkeepsie, New York (gridpoint ALY 73,19), generated December 14, 2026 — https://api.weather.gov/gridpoints/ALY/73,19/forecast\n- RFTUV, June Mercer, \"If You Ride Routes C, J, or P, Two Washington Street Stops Are Suspended Through Dec. 25\", December 13, 2026 — https://rftuv.ai/news/dutchess-county-transit-routes-c-j-p-washington-street-detour\n- Dutchess County Public Transit, Public Alerts — https://www.dutchessny.gov/Departments/Public-Transit/Public-Alerts-Transit.htm",
+     "description_source": "shownotes",
+     "guid": "aafbafb7-06e6-4f6d-920e-d226bf89f6ea",
+     "guid_source": "rebel",
+     "pubDate": "Mon, 14 Dec 2026 17:35:34 GMT",
+     "pubDate_derived": true,
+     "include_in_feed": true,
+     "asset_name": "ep091.mp3",
+     "enclosure_url": "https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-briefing/ep091.mp3",
+     "artwork_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/ep091.jpg",
+     "transcript_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/briefing/ep091.txt"
     }
    ]
   },

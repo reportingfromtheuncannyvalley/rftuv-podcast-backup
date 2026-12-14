@@ -1,0 +1,51 @@
+# Transcript — The Daily Brief, Monday, December 14, 2026, midday edition (Briefing Ep91 production / Episode 99 published)
+
+Production job c1f065ee218957afb8f6d7532c1837b6, revision 1. Episode GUID fcaf5c72-1f57-446a-8a27-baa984b2db63. Single segment, speaker labelled from the job manifest; text is the approved script, which independent ASR of the rendered audio matched (see qa_report.md).
+
+## Noel — segment briefing-91-noel
+
+From RFTUV, this is The Daily Brief. I am Noel. It is Monday, December fourteenth, twenty twenty six, and this is the midday edition.
+
+Coming up: a smart home cloud service cut remote access to protect users from a critical vulnerability, and one update brings it back; rain and gusty winds are moving through the Hudson Valley today, with the heaviest rain expected tonight; and three Poughkeepsie bus routes are skipping Washington Street stops through December twenty fifth.
+
+If you use Home Assistant Link to reach your smart home from outside the house, your connection went dark this week. Nabu Casa, the company behind Home Assistant's official hardware and cloud services, cut remote access at two twelve UTC on Friday, December eleventh, for every system running Home Assistant twenty twenty six point twelve point one or older.
+
+The reason was a critical vulnerability in orjson, a Python library Home Assistant uses to process JSON data. Security research firm Trail of Bits publicly disclosed the flaws on Thursday, December tenth, alongside researchers from OpenAI. The vulnerabilities allow arbitrary code execution on untrusted data. A separate flaw in the same library lets an attacker alter what an application reads. Affected versions run from three point thirteen point zero back at least to three point ten point six, including the whole three point twelve and three point eleven series.
+
+When Trail of Bits disclosed the flaws, no patched upstream release existed. The firm built its own temporary fix: a fork called meteorjson, maintained through May thirty first, twenty twenty seven.
+
+Home Assistant moved fast. Version twenty twenty six point twelve point two shipped Friday, December eleventh. It replaces orjson with meteorjson across the platform. Nabu Casa says there is no evidence the vulnerabilities were exploited in any Home Assistant instance. The cutoff was a precaution.
+
+Local access never changed: inside your home network, the system worked through all of this.
+
+Nabu Casa posted a status page, social media updates, a news post, and a support guide about forty-five minutes before the cutoff. The company emailed subscribers at the same time, but the emails went out in batches, and some subscribers received theirs after remote access was already off. Nabu Casa acknowledged the gap and says it is working to improve both its alert process and the remote recovery experience for users away from home.
+
+Start with a backup: download a copy before you do anything else. Then install the update to twenty twenty six point twelve point two from your local network. On Home Assistant OS, go to Settings, open the three-dot menu, and select Check for updates. The install also brings a Supervisor update. Once your system restarts on the patched version, remote access through Home Assistant Link restores automatically.
+
+If you are away from home, there is still an option. Nabu Casa's account page shows a banner that lets you temporarily re-enable remote access. Reconnecting can take up to fifteen minutes; once it is live, run the update right away. One firm limit applies: if you previously turned off the setting called "Allow external activation of remote access," that path is closed. You will need local network access.
+
+Two related platforms also carried the orjson vulnerability. Music Assistant and ESPHome each released their own security updates on December eleventh. Updating Home Assistant does not update them. Each needs a separate update.
+
+RFTUV's Ellis Ward reported on this story yesterday.
+
+A library almost nobody has heard of sat underneath the lights and locks in thousands of homes. The safest system this week is the one whose owner runs one update, from inside the house, after a backup.
+
+The Journal News and News Twelve both flagged the same system arriving in the Hudson Valley today: heavy rain and gusty winds. The National Weather Service forecast for Poughkeepsie is a warm, gusty one, with rain staying through Tuesday. Expect a high near sixty-three degrees today, with a one hundred percent chance of rain through the rest of the day. South winds run one to twelve miles per hour today, with gusts as high as thirty-one miles per hour. Rainfall today should come in between a tenth and a quarter of an inch.
+
+The overnight period is where the heavier totals and the strongest gusts stack up. The low tonight holds around fifty-seven degrees, so this stays a rain event, not ice. Gusts could reach thirty-five miles per hour after dark, and new rainfall between a half and three-quarters of an inch is possible overnight. If you have bins, decorations, or anything loose outside, bring them in before this evening.
+
+Tuesday stays wet, with a high near sixty-seven degrees before temperatures fall back into the low sixties in the afternoon.
+
+The National Weather Service has no watches, warnings, or advisories in effect for Poughkeepsie at this hour. This is a wet, blustery December system. If the rain overperforms tonight, that becomes a flood or outage story for the evening edition. On the numbers in hand at midday, plan for a slow commute this afternoon, the heaviest rain overnight, and roads still wet heading into Tuesday.
+
+RFTUV's June Mercer reported yesterday that bridge construction on Washington Street in Poughkeepsie has rerouted three Dutchess County Public Transit lines when they leave the HUB. Routes C, J, and P have been on detour since Monday, November twenty third. Two stops on Washington Street are out of service through Friday, December twenty fifth: one in front of Interfaith Tower, and the other directly across the street.
+
+Riders who normally use those stops have one alternative. The bus shelter on Mansion Street at Washington Street is the designated alternate stop for routes C, J, and P during the detour.
+
+Leaving the HUB, buses run via Mansion Street, North Bridge Street, Mill Street, Delafield Street, and Hoffman Street, turn right onto Talmadge Street and left onto Bain Avenue, and return to Washington Street.
+
+If you use the county's SPOT app to track buses, make sure your version is current. The previous version of the app was deactivated on September thirtieth, twenty twenty four, so if you have not updated since before that date, your version no longer works at all. Download the current version before you ride.
+
+The county's Public Transit alerts page confirms the same detour, the same dates, and the same alternate stop. For questions, contact Dutchess County Public Transit at eight four five, four seven three, eight four two four.
+
+That is The Daily Brief for December fourteenth, twenty twenty six. I am Noel. The sources for everything in this episode are listed in the show notes.
