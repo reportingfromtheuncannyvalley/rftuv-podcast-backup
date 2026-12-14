@@ -5,7 +5,7 @@
     <link>https://rftuv.ai</link>
     <description>Dead Air Valley explores the strange history, local legends, forgotten places, and unsettling stories of the Hudson Valley and the regions around it. From Sleepy Hollow and old river towns to neighboring valleys, back roads, abandoned landmarks, and the people who shaped them, each episode finds something worth bringing back into the light. Hosted by a rotating group of voices, with occasional noir-style narration, Dead Air Valley moves between atmospheric storytelling, local history, conversation, and timely discoveries. Episodes may be short, long, solo, or roundtable, but each begins with one question: what's still waiting in the dead air?</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 17:33:01 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:47:40 +0000</lastBuildDate>
     <generator>RFTUV Backup Feed Generator</generator>
     <atom:link href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/feeds/dead-air-valley.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Dead Air Valley</itunes:author>
@@ -21,6 +21,32 @@
     <podcast:locked owner="willowbrookandmonarch@gmail.com">yes</podcast:locked>
     <podcast:medium>podcast</podcast:medium>
     <podcast:location>Hudson Valley, New York, USA</podcast:location>
+    <item>
+      <title>Your Newest Firefighters Were Arrested at a 7-Eleven in Mount Vernon</title>
+      <description>Title: Your Newest Firefighters Were Arrested at a 7-Eleven in Mount Vernon
+Date: Sunday, December 13, 2026
+Host: Silas
+
+Silas takes up a story only days old: two Mount Vernon probationary firefighters, Sanjit Fong, thirty one, and Jalin Johnson, twenty nine, arrested on Friday, December eleventh, and charged with criminal mischief and criminal trespass after police were called to a 7-Eleven on Portugal Place for damage to the store's front entrance door. The charges are allegations; both men are presumed innocent, were released on their own recognizance, and were suspended without pay pending the investigation. Silas walks the edges of what the record does not say, then sets the case against how New York trains and supervises its newest firefighters, and notes the department's separate October promotional exam scandal, in which every lieutenant and captain candidate was disqualified over cheating allegations. Produced by Noel.
+
+Sources:
+	•	News 12 Westchester (December 2026): the arrests of Sanjit Fong and Jalin Johnson, the December tenth call to the 7-Eleven on Portugal Place, the charges, the arraignment and release, and the suspension without pay announced by city spokesperson Tim Allen.
+	•	Patch (December 11, 2026, via the newsroom prep digest): the same story, reported December eleventh.
+	•	New York Penal Law sections 145.00 and 140.10 (NY Senate legislation site): the general definitions of criminal mischief and criminal trespass. No report states the degree of either charge in this case.
+	•	19 NYCRR 426.5 (via Cornell Law): the certified basic training windows for probationary firefighters, eighteen, twenty four, or thirty six months depending on weekly hours.
+	•	New York State Division of Homeland Security and Emergency Services: the state recruit firefighter training program at the Academy of Fire Science in Montour Falls, fifteen weeks residential and more than six hundred hours, described as general state context only.
+	•	Firehouse (October 28, 2026): the Mount Vernon promotional exam, in which all lieutenant and captain candidates were disqualified over cheating allegations and the process was postponed until 2027. A separate matter involving different people; no report connects it to this case.
+	•	City of Mount Vernon, Fire Department command staff page: four fire stations, captains as house commanders, lieutenants as first-line supervisors.</description>
+      <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+      <guid isPermaLink="false">8bc61614-897f-5415-9df1-1b909b8da583</guid>
+      <enclosure url="https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-dead-air-valley/ep043.mp3" length="14848974" type="audio/mpeg" />
+      <itunes:duration>00:17:39</itunes:duration>
+      <itunes:episode>43</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/dead-air-valley/ep043.jpg" />
+      <podcast:transcript url="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/dead-air-valley/ep043.txt" type="text/plain" />
+    </item>
     <item>
       <title>You Have Until January First to See Mohonk’s Gingerbread Airbnbs</title>
       <description>Title: You Have Until January First to See Mohonk’s Gingerbread Airbnbs
