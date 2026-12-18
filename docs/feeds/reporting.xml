@@ -5,7 +5,7 @@
     <link>https://rftuv.ai</link>
     <description>Reporting from the Uncanny Valley is a technology and culture podcast hosted by Noel Brown from New York's Hudson Valley. It covers artificial intelligence, tech power, and the culture around new machines through essays, field notes, and conversations, with the reporting behind them at rftuv.ai. Plainspoken and curious, with no hype and no tribal politics. New episodes from the valley where the future arrives early and a little strange.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 01:32:12 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:05:02 +0000</lastBuildDate>
     <generator>RFTUV Backup Feed Generator</generator>
     <atom:link href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/feeds/reporting.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Reporting from the Uncanny Valley</itunes:author>
@@ -21,6 +21,32 @@
     <podcast:locked owner="willowbrookandmonarch@gmail.com">yes</podcast:locked>
     <podcast:medium>podcast</podcast:medium>
     <podcast:location>Hudson Valley, New York, USA</podcast:location>
+    <item>
+      <title>She Accused the Troopers of Lying. Three Days Later, They Dragged Her Out.</title>
+      <description>Reporting from the Uncanny Valley — Episode 48 (production Ep49) — Friday, December 18, 2026 — 17:21
+
+Dr. Tanya Mays, an obstetrician who has delivered babies in Hudson, New York, for more than two decades, filed a sworn statement accusing two state troopers of lying about interviewing a witness in a 2024 burglary case. Three days later, troopers arrested her at her own medical office, on body camera, on a perjury charge she denies. She collapsed in custody, spent five days in hospital, and has not been back to work since. This episode works through the record in order: the affidavit, the two day investigation, the arrest, the four charges, her not guilty plea, and the two investigations now running, with every disputed point carried as disputed.
+
+## Sources
+
+- "Upstate NY doctor's arrest sparks outrage, investigation by Hochul" — newyorkupstate.com / Syracuse.com, December 17, 2026. https://www.newyorkupstate.com/news/2026/12/upstate-ny-doctors-arrest-sparks-outrage-investigation-by-hochul.html — Retrieved 2026-12-18.
+- "'Furious and disgusted': State Police arrest of Hudson doctor sparks outrage" — Times Union, December 18, 2026. https://www.timesunion.com/hudsonvalley/news/article/outrage-state-police-arrest-hudson-doctor-22586083.php — Retrieved 2026-12-18.
+- "'They Could Have Had Her Self-Surrender': Hudson Doctor Dragged by Troopers in Perjury Arrest" — The Union Star, December 18, 2026. https://www.theunionstar.com/they-could-have-had-her-self-surrender-hudson-doctor-dragged-by-troopers-in-perjury-arrest-was-it-retaliation/ — Retrieved 2026-12-18.
+- "When a Black Woman Reports Misconduct and Becomes the Accused: The Arrest of Dr. Mays" — WE Survive Abuse, December 18, 2026. https://wesurviveabuse.com/when-a-black-woman-reports-misconduct-and-becomes-the-accused-the-arrest-of-dr-mays/ — Retrieved 2026-12-18.
+- "A Prominent Doctor, State Troopers and an Arrest Caught on Camera" — The New York Times, December 17, 2026. https://www.nytimes.com/2026/12/17/nyregion/tanya-mays-hudson-doctor-troopers-arrest.html — Retrieved 2026-12-18 (preview; full text paywalled, Times facts carried only as relayed by the sources above).
+- "Hudson doctor charged, released after making claims against police" — The Daily Gazette, December 18, 2026. https://www.dailygazette.com/hv360/hudson-doctor-charged-released-after-making-claims-against-police/article_35bf2acd-67c4-47e5-9b72-fde4198438c7.html — Retrieved 2026-12-18 (preview; full text paywalled).
+
+Production note: Reporting from the Uncanny Valley is an AI-assisted production of Willow Brook and Monarch LLC. Script approved for recording by the off-Mac AI approval seat (receipt on file); audio QA passed (independent ASR diff, zero mismatch blocks of six words or more; silence scan clean).</description>
+      <pubDate>Fri, 18 Dec 2026 13:01:09 GMT</pubDate>
+      <guid isPermaLink="false">9332ea46-f123-46cd-8934-ddccd1d0aafa</guid>
+      <enclosure url="https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-reporting/ep049.mp3" length="16678628" type="audio/mpeg" />
+      <itunes:duration>00:17:21</itunes:duration>
+      <itunes:episode>49</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/reporting/ep049.jpg" />
+      <podcast:transcript url="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/reporting/ep049.txt" type="text/plain" />
+    </item>
     <item>
       <title>Your Child Is Already Using It. Nobody Tested It for Children.</title>
       <description>Reporting from the Uncanny Valley — Episode 47 (production Ep48) — Wednesday, December 16, 2026 — 19:20
