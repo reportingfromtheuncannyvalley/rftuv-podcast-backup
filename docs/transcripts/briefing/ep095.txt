@@ -1,0 +1,43 @@
+# Transcript — The RFTUV Daily Brief, Friday, December 18, 2026 (production Ep95 / published Episode 103)
+
+Production job 47cde1a08e0759e9a694a221a1d0943c, revision 1. Episode GUID db7515ff-9199-478e-b4e1-c5569b58138d. Single segment, speaker labelled from the job manifest; text is the approved script, which independent ASR of the rendered audio matched (see qa_report.md).
+
+## Transcript
+
+From RFTUV, this is The Daily Brief. I am Noel. It is Friday, December eighteenth, twenty twenty six, and this is the midday edition.
+
+Three stories today: your unemployment claim now runs through a system that hangs up by design, while Albany promises childcare by twenty twenty nine and chips by twenty thirty; Marist just broke ground on a one hundred million dollar science and health initiative in Poughkeepsie; and the Thruway is putting AI in work zones on roads you drive this week.
+
+RFTUV's Callahan Blackwood published this accountability piece yesterday. Albany's calendar runs on announcements. Dutchess County's First Three programme aims to create up to one thousand new licensed childcare seats for children from birth through age three, backed by more than twenty million dollars a year in state funding. Thirty five providers have committed, for up to two hundred slots. Family enrollment starts in twenty twenty seven, with full buildout through twenty twenty nine. Governor Kathy Hochul has proposed more than three billion dollars in annual new tax revenue for universal childcare statewide. Micron Technology is building a semiconductor plant in Clay, in Onondaga County, with an investment of more than one hundred billion dollars. It broke ground in January of this year. Production is expected in twenty thirty, promising fifty thousand jobs, including nine thousand direct positions. The jobs are four years away.
+
+Against that future, the present. New York's Department of Labor replaced its fifty year old unemployment insurance system at a cost of one hundred eighty million dollars, according to CBS News New York. The transition required a planned blackout of nine to twelve days beginning November second and a full launch by November thirteenth, with more than fifty thousand claimants certified and waiting.
+
+The department told News ten N B C that in a single week after the upgrade, sixty seven thousand, two hundred twenty four calls were disconnected. The disconnections were not a glitch. The system hangs up by design. When the queue fills, the line goes dead.
+
+Commissioner Roberta Reardon told CBS News New York on December eleventh that the system had growing pains and that claimants were not lost in the system. The department has not said, as of December twelfth, how many remain unpaid, or when the backlog clears. No date has been given. The department's own help page lists active known issues, including login loops and a system failure error, with workarounds for each.
+
+Kelly Callagee Falzone posted on December eighth that she had been out of work for more than a month, her payments held, and she could not file, call, or reach anyone. Senator Alexis Weik posted on December fourteenth directing constituents to updated department information because the system had created delays and difficulties. The state can announce twenty twenty nine and twenty thirty, but a claimant this month needs to know what it owes someone whose call is disconnected by design right now, and by what date.
+
+A ceremony in Poughkeepsie this week put shovels in the ground as Marist University broke ground on a new Science and Health building. The building is the centerpiece of a one hundred million dollar initiative, covering one hundred thousand square feet and projected to open in fall twenty twenty eight.
+
+The structure will connect directly to Marist's existing Allied Health building, forming a Science and Health Complex. That combined footprint will triple what the university currently puts toward science and health. Inside, students will find teaching labs, research spaces, collaborative learning environments, and flexible classrooms. The building will serve as the new physical home of the School of Science, designed by HGA, and to be constructed by Consigli Construction.
+
+President Kevin Weinman said the groundbreaking turns an ambitious vision into reality, reflecting the university's confidence in its own future. The initiative responds to direct pressure in the job market. Healthcare and STEM employers need workers, and that demand keeps growing. The university is also exploring a proposed nursing program, one that has not been approved.
+
+Hailey Trabulsi, a biomedical sciences major in the class of twenty twenty nine, said spaces designed for collaboration will be invaluable to future Marist students.
+
+A health and science build at the center of a one hundred million dollar initiative is now underway in Poughkeepsie. I will be watching what it trains people for, and who gets those jobs, between now and twenty twenty eight.
+
+The New York State Thruway Authority and Google Public Sector announced yesterday a partnership to deploy ClearWorkZone, an AI-powered work zone safety system, across the Authority's five hundred seventy mile network from the Bronx to Buffalo. The system was built with ClearObject and runs on Google Cloud Vision AI.
+
+It runs on attenuator trucks, the crash trucks that protect crews from vehicle impacts. Workers set the zone perimeter on a touchscreen, no cellular connection required. A Vision AI model on an edge device watches the live camera feeds. When a vehicle crosses in, wearables clipped to crew vests vibrate, flash, and sound an alarm in approximately half a second. The wearables reach workers up to two thousand feet from the truck. From intrusion to a worker clearing twelve feet takes under three seconds.
+
+RFTUV's Ellis Ward reports that the system does not measure speed, read license plates, issue fines, or alert drivers. It alerts the crew.
+
+Work zones on the combined state and Thruway network recorded four hundred fifty intrusions in twenty twenty four, resulting in more than one hundred fifty injuries and four deaths. The Thruway separately recorded more than one hundred fifty six work zone crashes in twenty twenty four and two hundred twenty eight in twenty twenty five. Intrusions and crashes measure different events.
+
+The system is live in the Albany and New York divisions. Rollouts to the Syracuse and Buffalo divisions are planned. The December seventeenth release left one item open: incident images and video go to Google Cloud for review and reporting, with no stated retention period, access list, sharing terms, or deletion policy.
+
+Thruway Authority Executive Director Frank G. Hoare said there is no routine day for road crews, and the Authority is committed to workers getting home safely. Drivers carry part of that: read the orange signs, slow to the posted limit, merge early, obey the flagger, keep your distance, put the phone down, and move over.
+
+That is the midday edition of The Daily Brief, from RFTUV. I am Noel. We will be back with the evening edition.

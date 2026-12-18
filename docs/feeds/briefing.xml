@@ -5,7 +5,7 @@
     <link>https://rftuv.ai</link>
     <description>The RFTUV Briefing is a short AI news and tech news podcast from Reporting from the Uncanny Valley (RFTUV), built from reporting and analysis at rftuv.ai. In a few minutes: what changed, why it matters, and what to watch next, in plain language. A quick briefing on artificial intelligence, technology, culture, and power, reported by humans.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 13:05:02 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:40:43 +0000</lastBuildDate>
     <generator>RFTUV Backup Feed Generator</generator>
     <atom:link href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/feeds/briefing.xml" rel="self" type="application/rss+xml" />
     <itunes:author>The RFTUV Briefing</itunes:author>
@@ -20,6 +20,28 @@
     <podcast:guid>dd1b915a-98c8-59c0-a2ce-b5f61f5255a9</podcast:guid>
     <podcast:locked owner="willowbrookandmonarch@gmail.com">yes</podcast:locked>
     <podcast:medium>podcast</podcast:medium>
+    <item>
+      <title>Your Unemployment Claim Hangs Up by Design. Albany Promises 2029.</title>
+      <description>The Daily Brief, midday edition, Friday, December 18, 2026. Host: Noel.
+
+New York's Department of Labor replaced its fifty year old unemployment system for one hundred eighty million dollars, and in a single week after the upgrade, sixty seven thousand, two hundred twenty four calls were disconnected, by a system the department acknowledges hangs up by design when the queue fills. Marist University has broken ground in Poughkeepsie on a one hundred thousand square foot Science and Health building, the centerpiece of its one hundred million dollar Science and Health Initiative, projected to open in fall twenty twenty eight. And the New York State Thruway Authority and Google Public Sector have deployed ClearWorkZone, an AI powered system on attenuator trucks that alerts road crews in about half a second when a vehicle breaches a work zone, now live in the Albany and New York divisions.
+
+## Sources
+
+- RFTUV, Callahan Blackwood, "They Promised Childcare by 2029. They Can't Pay Unemployment in 2026.", December 17, 2026, https://rftuv.ai/news/they-promised-childcare-by-2029-they-cant-pay-unemployment-in-2026
+- Marist University, "Marist University Breaks Ground on Future Home for Healthcare Leaders and Scientists", December 2026, https://www.marist.edu/w/science-and-health-groundbreaking-release
+- New York State Thruway Authority, "Thruway Authority Partners with Google Public Sector to Advance Work Zone Safety with AI-Powered Edge Technology", December 17, 2026, https://thruway.ny.gov/about/news/thruway-authority-partners-google-public-sector-advance-work-zone-safety-ai-powered-edge
+- RFTUV, Ellis Ward, "The Work Zone Now Watches for the Car Coming at Its Crew. Here Is How You Drive Through It.", December 18, 2026, https://rftuv.ai/news/the-work-zone-now-watches-for-the-car-coming-at-its-crew-here-is-how-you-drive-through-it</description>
+      <pubDate>Fri, 18 Dec 2026 17:37:35 GMT</pubDate>
+      <guid isPermaLink="false">dfa7d5fa-287c-4732-829a-d87bcd744c49</guid>
+      <enclosure url="https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-briefing/ep095.mp3" length="6887012" type="audio/mpeg" />
+      <itunes:duration>00:07:09</itunes:duration>
+      <itunes:episode>95</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/ep095.jpg" />
+      <podcast:transcript url="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/briefing/ep095.txt" type="text/plain" />
+    </item>
     <item>
       <title>You Cannot Find Childcare Today. The New Seats Do Not Arrive Until 2027.</title>
       <description>The Daily Brief — midday edition, Thursday, December 17, 2026. Host: Noel.

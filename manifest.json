@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-18T13:03:20.795565+00:00",
+ "generated": "2026-12-18T17:39:10.471174+00:00",
  "audio_host": "github-releases",
  "shows": [
   {
@@ -25,7 +25,7 @@
    "release_tag": "audio-briefing",
    "feed_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/feeds/briefing.xml",
    "artwork_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/cover.jpg",
-   "rebel_published_count": 45,
+   "rebel_published_count": 46,
    "episodes": [
     {
      "episode_number": 36,
@@ -2624,6 +2624,33 @@
      "enclosure_url": "https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-briefing/ep094.mp3",
      "artwork_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/ep094.jpg",
      "transcript_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/briefing/ep094.txt"
+    },
+    {
+     "episode_number": 95,
+     "production_episode_number": 95,
+     "title": "Your Unemployment Claim Hangs Up by Design. Albany Promises 2029.",
+     "bundle_title": "Your Unemployment Claim Hangs Up by Design. Albany Promises 2029.",
+     "source": "network-bundle",
+     "bundle_folder": "/home/hatch/workspace/podcast-network/archive/briefing/2026-12-18-ep95",
+     "audio_local_path": "/home/hatch/workspace/podcast-network/archive/briefing/2026-12-18-ep95/audio.mp3",
+     "audio_bytes": 6887012,
+     "duration_seconds": 429,
+     "duration": "00:07:09",
+     "duration_source": "bundle-metadata",
+     "date": "2026-12-18",
+     "feed_match": false,
+     "status_raw": "recorded_qa_pass_pending_rebel_publish",
+     "description": "The Daily Brief, midday edition, Friday, December 18, 2026. Host: Noel.\n\nNew York's Department of Labor replaced its fifty year old unemployment system for one hundred eighty million dollars, and in a single week after the upgrade, sixty seven thousand, two hundred twenty four calls were disconnected, by a system the department acknowledges hangs up by design when the queue fills. Marist University has broken ground in Poughkeepsie on a one hundred thousand square foot Science and Health building, the centerpiece of its one hundred million dollar Science and Health Initiative, projected to open in fall twenty twenty eight. And the New York State Thruway Authority and Google Public Sector have deployed ClearWorkZone, an AI powered system on attenuator trucks that alerts road crews in about half a second when a vehicle breaches a work zone, now live in the Albany and New York divisions.\n\n## Sources\n\n- RFTUV, Callahan Blackwood, \"They Promised Childcare by 2029. They Can't Pay Unemployment in 2026.\", December 17, 2026, https://rftuv.ai/news/they-promised-childcare-by-2029-they-cant-pay-unemployment-in-2026\n- Marist University, \"Marist University Breaks Ground on Future Home for Healthcare Leaders and Scientists\", December 2026, https://www.marist.edu/w/science-and-health-groundbreaking-release\n- New York State Thruway Authority, \"Thruway Authority Partners with Google Public Sector to Advance Work Zone Safety with AI-Powered Edge Technology\", December 17, 2026, https://thruway.ny.gov/about/news/thruway-authority-partners-google-public-sector-advance-work-zone-safety-ai-powered-edge\n- RFTUV, Ellis Ward, \"The Work Zone Now Watches for the Car Coming at Its Crew. Here Is How You Drive Through It.\", December 18, 2026, https://rftuv.ai/news/the-work-zone-now-watches-for-the-car-coming-at-its-crew-here-is-how-you-drive-through-it",
+     "description_source": "shownotes",
+     "guid": "dfa7d5fa-287c-4732-829a-d87bcd744c49",
+     "guid_source": "rebel",
+     "pubDate": "Fri, 18 Dec 2026 17:37:35 GMT",
+     "pubDate_derived": true,
+     "include_in_feed": true,
+     "asset_name": "ep095.mp3",
+     "enclosure_url": "https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-briefing/ep095.mp3",
+     "artwork_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/ep095.jpg",
+     "transcript_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/briefing/ep095.txt"
     }
    ]
   },
