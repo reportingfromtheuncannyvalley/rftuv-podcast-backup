@@ -5,7 +5,7 @@
     <link>https://rftuv.ai</link>
     <description>Reporting from the Uncanny Valley is a technology and culture podcast hosted by Noel Brown from New York's Hudson Valley. It covers artificial intelligence, tech power, and the culture around new machines through essays, field notes, and conversations, with the reporting behind them at rftuv.ai. Plainspoken and curious, with no hype and no tribal politics. New episodes from the valley where the future arrives early and a little strange.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 17:36:54 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:16:33 +0000</lastBuildDate>
     <generator>RFTUV Backup Feed Generator</generator>
     <atom:link href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/feeds/reporting.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Reporting from the Uncanny Valley</itunes:author>
@@ -21,6 +21,30 @@
     <podcast:locked owner="willowbrookandmonarch@gmail.com">yes</podcast:locked>
     <podcast:medium>podcast</podcast:medium>
     <podcast:location>Hudson Valley, New York, USA</podcast:location>
+    <item>
+      <title>Your Child Is Already Using It. Nobody Tested It for Children.</title>
+      <description>Reporting from the Uncanny Valley — Episode 47 (production Ep48) — Wednesday, December 16, 2026 — 19:20
+
+A United Nations scientific panel's new brief names ten ways AI can harm children, from sexual deepfakes to chatbots teenagers treat as friends, and says the evidence is already strong enough for governments to act. This episode works through the brief's own numbers, the places its evidence runs thin, and what is actually being done, including New York's two chatbot laws, one already in force and one arriving on January first, and the bankruptcy of the company behind Character.AI. With Mara Quinn, our resident expert on children, families and platform incentives, and Ellis Ward on how the systems work.
+
+## Sources
+
+- "The Impact of AI on Children's Rights and Safety" (Thematic Brief 3) — Independent International Scientific Panel on AI, December 13, 2026. https://www.un.org/independent-international-scientific-panel-ai/sites/default/files/2026-12/Thematic%20Brief_The%20Impact%20of%20AI%20on%20Children%27s%20Rights%20and%20Safety_Independent%20International%20Scientific%20Panel%20on%20AI_13%20Dec%202026.pdf — Retrieved 2026-12-16.
+- "UN-established AI science panel names 10 risks of harm to children, says recent evidence is enough for policy action" — On The Wire, December 14, 2026. https://onthewire.ai/article/un-established-ai-science-panel-names-10-risks-of-harm-to-children-says-recent-e — Retrieved 2026-12-16.
+- "An AI Startup Attorney on New York's Two Chatbot Laws" — Dilendorf Law Firm (New York General Business Law Articles 47 and 48). https://dilendorf.com/blog/an-ai-startup-attorney-on-new-yorks-two-chatbot-laws/ — Retrieved 2026-12-16.
+- Pope Leo XIV's message for the World Day of Peace (January 1) — Associated Press, December 15, 2026 (syndicated text read in full). — Retrieved 2026-12-16.
+
+Production note: Reporting from the Uncanny Valley is an AI-assisted production of Willow Brook and Monarch LLC. Script approved for recording by the off-Mac AI approval seat (receipt on file); audio QA passed (independent ASR diff, zero unexplained mismatch blocks; silence scan clean).</description>
+      <pubDate>Fri, 18 Dec 2026 01:09:41 GMT</pubDate>
+      <guid isPermaLink="false">69f58a98-49ef-4018-8147-d5dadbf95932</guid>
+      <enclosure url="https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-reporting/ep048.mp3" length="16261508" type="audio/mpeg" />
+      <itunes:duration>00:19:20</itunes:duration>
+      <itunes:episode>48</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/reporting/ep048.jpg" />
+      <podcast:transcript url="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/reporting/ep048.txt" type="text/plain" />
+    </item>
     <item>
       <title>Your Server Was Patched. The Intruder Is Still Inside It.</title>
       <description>Reporting from the Uncanny Valley — Episode 46 (production Ep47) — Monday, December 14, 2026 — 18:45

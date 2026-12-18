@@ -5,7 +5,7 @@
     <link>https://rftuv.ai</link>
     <description>The RFTUV Briefing is a short AI news and tech news podcast from Reporting from the Uncanny Valley (RFTUV), built from reporting and analysis at rftuv.ai. In a few minutes: what changed, why it matters, and what to watch next, in plain language. A quick briefing on artificial intelligence, technology, culture, and power, reported by humans.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 17:36:54 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:16:33 +0000</lastBuildDate>
     <generator>RFTUV Backup Feed Generator</generator>
     <atom:link href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/feeds/briefing.xml" rel="self" type="application/rss+xml" />
     <itunes:author>The RFTUV Briefing</itunes:author>
@@ -20,6 +20,49 @@
     <podcast:guid>dd1b915a-98c8-59c0-a2ce-b5f61f5255a9</podcast:guid>
     <podcast:locked owner="willowbrookandmonarch@gmail.com">yes</podcast:locked>
     <podcast:medium>podcast</podcast:medium>
+    <item>
+      <title>Your Unemployment Claim Now Runs Through a Private Company</title>
+      <description>The Daily Brief — midday edition, Wednesday, December 16, 2026. Host: Noel.
+
+New Yorkers filing a new unemployment claim must now verify their identity through ID.me, a private company, because the Social Security Administration suspended its verification connections with every state unemployment program after cyberattacks in other states, and no date has been given for the federal route to return. Twenty-one conditional supportive housing awards from a $45.9 million statewide round have landed in the Mid-Hudson, and the state has not said which counties, providers, or projects they belong to. And Hudson Valley lawmakers say Region 8 has the worst-rated roads and bridges in New York and are asking Governor Hochul for a $60 billion, five-year transportation capital plan in January's Executive Budget.
+
+## Sources
+
+- RFTUV, Callahan Blackwood, "Your Unemployment Claim Now Runs Through ID.me. New York Says the Federal Route Is Closed.", December 15, 2026 — https://rftuv.ai/news/your-unemployment-claim-now-runs-through-idme-new-york-says-the-federal-route-is-closed
+- RFTUV, Mara Quinn, "Your Mid Hudson Housing Wait Meets a New Funding Round", December 15, 2026 — https://rftuv.ai/news/your-mid-hudson-housing-wait-meets-a-new-funding-round
+- RFTUV, Callahan Blackwood, "Hudson Valley Roads: Lawmakers Demand $60B Fix", December 16, 2026 — https://rftuv.ai/news/your-roads-and-bridges-are-the-worst-in-new-york-lawmakers-want-60-billion-to-fix-them</description>
+      <pubDate>Fri, 18 Dec 2026 01:12:10 GMT</pubDate>
+      <guid isPermaLink="false">37f34401-e7f8-49cb-a296-42a9b93b3b56</guid>
+      <enclosure url="https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-briefing/ep093.mp3" length="7015268" type="audio/mpeg" />
+      <itunes:duration>00:07:17</itunes:duration>
+      <itunes:episode>93</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/ep093.jpg" />
+      <podcast:transcript url="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/briefing/ep093.txt" type="text/plain" />
+    </item>
+    <item>
+      <title>Your County Tax Rate Is Falling. Tomorrow Decides If It Stays.</title>
+      <description>The Daily Brief — midday edition, Tuesday, December 15, 2026. Host: Noel.
+
+Dutchess County's 2027 budget would cut the county property tax rate from $2.11 to $2.02 per $1,000 of assessed value, worth $27 a year on a $300,000 assessment, and tomorrow's December 16 meeting on veto overrides and the tax levy decides whether it stands. County Executive Sue Serino has vetoed two amendments restoring drug task force reimbursements to the City of Poughkeepsie and Fishkill, saying the funding structure must stay fair across all six participating agencies. And Blue Hill at Stone Barns in Tarrytown has been promoted to three Michelin stars, the only three-star restaurant in Westchester County.
+
+## Sources
+
+- RFTUV, June Mercer, "Your County Tax Rate Is Falling. Here's What That Means for Your Bill.", December 13, 2026 — https://rftuv.ai/news/dutchess-county-budget-tax-rate-2027
+- Dutchess County, "2027 County Budget Nears Final Adoption" (county release via EIN Presswire), December 15, 2026 — https://automotive.einnews.com/pr_news/962766242/2027-county-budget-nears-final-adoption
+- The Public Briefing, "Serino vetoes two Dutchess drug task force funding restorations" (reporting Mid Hudson News), December 2026 — https://thepublicbriefing.com/story/serino-vetoes-two-dutchess-drug-task-force-funding-restorations--71488a12a7f56d0d
+- lohud (Rockland/Westchester Journal News), Jeanne Muchnick, "Westchester restaurant promoted to Three Stars by Michelin Guide", December 15, 2026 — https://www.lohud.com/story/life/food/restaurants/2026/12/15/blue-hill-at-stone-barns-in-tarrytown-promoted-to-three-stars/93240028007/</description>
+      <pubDate>Fri, 18 Dec 2026 01:06:04 GMT</pubDate>
+      <guid isPermaLink="false">fb7cc2fc-e517-4d89-8061-23bae1222110</guid>
+      <enclosure url="https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-briefing/ep092.mp3" length="6540260" type="audio/mpeg" />
+      <itunes:duration>00:06:47</itunes:duration>
+      <itunes:episode>92</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/ep092.jpg" />
+      <podcast:transcript url="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/briefing/ep092.txt" type="text/plain" />
+    </item>
     <item>
       <title>Your Smart Home Went Dark. The Fix Is Already in Your House.</title>
       <description>The Daily Brief — midday edition, Monday, December 14, 2026. Host: Noel.

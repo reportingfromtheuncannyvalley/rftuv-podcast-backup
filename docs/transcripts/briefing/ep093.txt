@@ -1,0 +1,47 @@
+# Transcript — The Daily Brief, Wednesday, December 16, 2026, midday edition (Briefing Ep93 production / Episode 101 published)
+
+Production job 1a114ecf43a15a309762ab2199472e63, revision 1. Episode GUID dbc06363-1a88-44ca-94ef-bb701c3990f0. Single segment, speaker labelled from the job manifest; text is the approved script, which independent ASR of the rendered audio matched at content level (see qa_report.md; one spot-listen flag at the Mara Quinn byline, ~197 s).
+
+## Noel — segment briefing-93-noel
+
+From RFTUV, this is The Daily Brief. I am Noel. It is Wednesday, December sixteenth, twenty twenty six, and this is the midday edition.
+
+Three stories today: your new unemployment claim in New York now runs through a private company because the federal verification route is closed with no return date; twenty one supportive housing awards just arrived in the Mid-Hudson and the state has not said where they go; and Hudson Valley lawmakers say your roads are the worst in New York and want sixty billion dollars for the state's road and bridge plan.
+
+We start with unemployment. RFTUV's Callahan Blackwood reported this story yesterday.
+
+The New York State Department of Labor confirmed this month that every new claimant must verify through ID.me. The Social Security Administration cut its verification connections with every state unemployment program, confirmed the suspension to the Associated Press last Saturday, December twelfth, and called it a precaution: cyberattacks hit unemployment systems in other states, and severing the connection keeps a state incident from reaching federal systems. The attack wave began around Friday, December fourth. The agency is working to restore access for states not hit or since confirmed secure, but offered no timeline and no stated test for restoration.
+
+New York says its own system was not hit and remains secure, and that this change is unrelated to a system upgrade the state completed recently.
+
+A new claimant needs a primary email address, a Social Security number, and a government-issued photo ID: a driver's license, a state-issued ID, a passport, a passport card, or a permanent resident card. Verification is at on dot ny dot gov slash idme. Already verified users do not repeat the process. The department says new filers may see temporary delays.
+
+The state has not explained how long verification takes or what recourse a claimant has if flagged or rejected. Data submitted to ID.me falls under that company's own privacy policies. The department's page does not say what ID.me retains, how long it keeps the data, or when it may be shared.
+
+First-time filers face the highest risk of disruption. Michele Evermore, a former federal labor official now at the National Employment Law Project, told the Associated Press the suspension is more likely to affect new claims than continuing payments. The country recently averaged roughly one hundred ninety two thousand new filings a week, against nearly one point seven million on continuing claims.
+
+The Telephone Claims Center takes automated calls around the clock at eight eight eight, two zero nine, eight one two four. The federal route is closed, and there is no public date for when it comes back.
+
+Forty five point nine million dollars in state housing money went to one hundred sixteen awards statewide; twenty one of those landed in the Mid-Hudson region. The state has not said where in the region they fall or what any individual award is worth.
+
+Governor Kathy Hochul announced the awards December second through the Empire State Supportive Housing Initiative. Mara Quinn reported yesterday. Statewide, one hundred sixteen conditional awards support up to one thousand four hundred units.
+
+The initiative pays operating costs and services for permanent supportive housing, can cover rental assistance, and does not build apartments. Launched in twenty sixteen as the operating arm of a fifteen-year plan to build twenty thousand supportive housing units, it has funded twelve thousand ninety six so far. The State Office of Mental Health runs the annual competition with seven other agencies.
+
+Conditional means two years to secure capital financing, then construction or rehabilitation, then leasing. Miss the window and funding goes back into the pool.
+
+The state has not named the counties, providers, whom they would serve, the region's unit count, or individual award amounts. The region spans seven counties: Dutchess, Orange, Putnam, Rockland, Sullivan, Ulster, and Westchester. The downstate tier, Westchester, Rockland, and Putnam, runs up to thirty four thousand dollars per unit per year. Dutchess, Orange, Sullivan, and Ulster sit at up to thirty one thousand dollars per unit per year.
+
+You cannot apply for this apartment today; each project runs its own intake for the people it serves, not a waiting list. If all one hundred sixteen awards reached the announced maximum, the program would near thirteen thousand five hundred units. The twenty thousand unit goal has five years left. The gap is several thousand units wide.
+
+RFTUV's Callahan Blackwood reported this story today. Yesterday at Montrose, State Senator Pete Harckham joined Hudson Valley lawmakers and labor leaders to ask Governor Kathy Hochul for sixty billion dollars in the state Department of Transportation's next five-year capital plan, twelve billion a year, to put state roads and bridges on a ten-year path to good repair. The governor answers in January.
+
+Harckham said Region Eight, covering Westchester, Rockland, Putnam, Orange, Dutchess, Ulster, and Sullivan counties, has had the worst-rated roads and bridges in New York for more than a decade, the most lane miles and bridges of any region, and ranks only third in funding.
+
+The American Road and Transportation Builders Association, drawing on the department's own asset management plan, found current funding covers only about thirty-five percent of the good-repair need, and estimated sixty billion dollars over five years would put the state's roads and bridges on a path toward a state of good repair. The current capital plan runs to about thirty-four point five billion dollars, and inflation has eroded roughly a quarter of its buying power.
+
+Rebuild New York Now put Region Eight's pavement need at nine point zero six billion dollars from twenty twenty-seven to twenty thirty-one, and counted three hundred forty-four of the state's Poor-rated bridges in Region Eight, the highest count and share of any region. TRIP calculated that poor roads cost drivers in the Poughkeepsie, Newburgh, and Middletown area two thousand one hundred fifty-six dollars per driver per year.
+
+The governor's office cites record investment and more than four thousand miles repaved this year. The American Society of Civil Engineers graded the state's bridges at C minus and its roads at D plus in its November twenty twenty six report card, and its data shows the share of state-owned roads in excellent condition rose from seventeen percent to twenty four percent between twenty twenty two and twenty twenty four, while the poor share fell from ten percent to eight percent. The coalition's point is that the pace does not match the documented need.
+
+That is The Daily Brief for December sixteenth, twenty twenty six. I am Noel. The sources for everything in this episode are listed in the show notes.

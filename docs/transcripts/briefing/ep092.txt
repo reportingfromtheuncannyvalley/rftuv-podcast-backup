@@ -1,0 +1,45 @@
+# Transcript — The Daily Brief, Tuesday, December 15, 2026 (Briefing Ep92 production / published Episode 100, midday edition)
+
+Production job b681d908c88f5337a3cf69f96b8a42f4, revision 1. Episode GUID 024392a3-37ed-4d57-9034-bfa519fe6273. Single segment, speaker labelled from the job manifest; text is the approved script, which independent ASR of the rendered audio matched (see qa_report.md).
+
+## Transcript
+
+From RFTUV, this is The Daily Brief. I am Noel. It is Tuesday, December fifteenth, twenty twenty six, and this is the midday edition.
+
+Coming up: your Dutchess County property tax rate is set to fall and tomorrow's meeting decides whether it stays that way; the county executive has vetoed two drug task force funding restorations in that same budget; and a Tarrytown restaurant just earned a third Michelin star.
+
+On Monday, December seventh, the Dutchess County Legislature passed a budget for twenty twenty seven and cut the county property tax rate. The vote was eighteen to five. Two members were absent. RFTUV's June Mercer reported the story on Sunday.
+
+The budget totals seven hundred twenty two point eight million dollars. The county property tax rate would fall from two dollars and eleven cents to two dollars and two cents per one thousand dollars of assessed value. That is a nine cent drop, about four and a half percent. The total levy stays below New York State's property tax cap.
+
+On a home assessed at three hundred thousand dollars, the county portion of a tax bill would fall from six hundred thirty three dollars a year to six hundred six dollars a year. That is twenty seven dollars a year, or about two dollars and twenty five cents a month. That math applies the rate change to a single assessed value. It is illustrative only, not a bill estimate. Your actual bill depends on your home's assessed value, any exemptions you hold, and what your school district, town, and village add on top.
+
+That last piece matters. By the county's own Budget in Brief figures, county taxes account for roughly ten percent of the average total property tax bill. School taxes account for about sixty five percent. Municipal taxes make up about twenty five percent. A four and a half percent cut on the county line lowers the total bill by a small fraction.
+
+The budget also touches the county sales tax. The county portion would move to four percent in June of twenty twenty seven. That change happens only if New York State passes home-rule legislation the county has requested. Clothing and footwear under one hundred ten dollars per item stay exempt from the county sales tax.
+
+The legislature added eleven amendments before passing the budget. Those amendments bring seven hundred thirty nine thousand, nine hundred twenty five dollars in added spending. Five hundred thirty nine thousand dollars of that is a direct county cost.
+
+The budget is not settled. The county executive can still veto individual line items. Tomorrow, Wednesday, December sixteenth, the legislature meets to consider any veto overrides and to formally adopt the tax levy. Until that vote closes, the two dollar and two cent rate is what the legislature approved eight days ago. It is their adopted position, not a finished obligation.
+
+Dutchess County Executive Sue Serino returned the twenty twenty seven budget today, vetoing two of the eleven amendments the legislature adopted. The two she rejected would restore county reimbursements to the City of Poughkeepsie and to Fishkill for officers those departments assign to the Dutchess County Drug Task Force, as Mid Hudson News reported.
+
+No one is arguing over whether the county funds the task force. Serino's October proposal put three million dollars toward task force support, including more than one million dollars for local police partners. The fight is over reimbursement amounts for participating agencies, not the program itself.
+
+Her veto memo, in the county's own release, says the point is preserving a fair and consistent funding structure for all six agencies that take part in the task force, and reinforcing the shared-services model the task force was built on. She objected to restoring funding for those two departments while other participants still faced cuts.
+
+Legislators Randy Johnson of Poughkeepsie and Doug McHoul of Fishkill won unanimous approval for their restoration amendments during budget review. Johnson's position was direct: those two departments should not lose added funding just because legislators from the other participating districts did not seek restorations of their own.
+
+District Attorney Anthony Parisi urged the legislature to sustain the vetoes. He also warned that the Town of Poughkeepsie police chief had signaled a possible withdrawal of an officer from the task force. The town and the city are separate agencies, and as of today, no withdrawal has occurred, no override vote has happened, and no staffing change is confirmed.
+
+The legislature takes that up tomorrow, Wednesday, December sixteenth, at six in the evening. That is also when legislators adopt the final tax levy, and that vote, not today's veto, is what determines the reimbursement amounts.
+
+Blue Hill at Stone Barns in Tarrytown earned three Michelin stars yesterday, moving up from two and reaching the top of the guide. The announcement came Monday, December fourteenth, at a ceremony held at The Glasshouse in New York. Frevo in the West Village was promoted to two stars at the same event, and eight new restaurants joined the guide.
+
+Blue Hill at Stone Barns is now the only restaurant in Westchester County with three stars. Michelin's anonymous inspectors called it a truly intentional operation with its own ecosystem, one where research, innovation, and collaboration push the boundaries of produce and sustainability. In their words, once seated, the day's harvest dictates the experience. They called it the epitome of farm-to-table dining. Impeccably grown vegetables dominate the progression, joined by dairy, heritage grains, and carefully sourced meats from the surrounding region, all set within a beautifully restored dairy barn. The inspectors named it one of America's most distinctive culinary destinations.
+
+Nearby, La Bastide by Andrea Calstier in North Salem holds its one star, which it first received in twenty twenty four. The broader guide covers Boston, Chicago, New York, Philadelphia, and Washington, and this round added thirteen Bib Gourmand distinctions for good quality at good value.
+
+A third star does not change what is on the plate tomorrow, but it changes who comes looking for it, and a farm restaurant in Tarrytown now carries the top rating in the guide for the whole region.
+
+That is The Daily Brief for December fifteenth, twenty twenty six. I am Noel. The sources for everything in this episode are listed in the show notes.
