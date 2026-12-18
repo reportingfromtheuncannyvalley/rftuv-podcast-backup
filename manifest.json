@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-18T01:15:21.440645+00:00",
+ "generated": "2026-12-18T01:17:16.644095+00:00",
  "audio_host": "github-releases",
  "shows": [
   {
@@ -2597,6 +2597,33 @@
      "enclosure_url": "https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-briefing/ep093.mp3",
      "artwork_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/ep093.jpg",
      "transcript_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/briefing/ep093.txt"
+    },
+    {
+     "episode_number": 94,
+     "production_episode_number": 94,
+     "title": "You Cannot Find Childcare Today. The New Seats Do Not Arrive Until 2027.",
+     "bundle_title": "You Cannot Find Childcare Today. The New Seats Do Not Arrive Until 2027.",
+     "source": "network-bundle",
+     "bundle_folder": "/home/hatch/workspace/podcast-network/archive/briefing/2026-12-17-ep94",
+     "audio_local_path": "/home/hatch/workspace/podcast-network/archive/briefing/2026-12-17-ep94/audio.mp3",
+     "audio_bytes": 7499108,
+     "duration_seconds": 467,
+     "duration": "00:07:47",
+     "duration_source": "bundle-metadata",
+     "date": "2026-12-17",
+     "feed_match": false,
+     "status_raw": "recorded_qa_pass_pending_rebel_publish",
+     "description": "The Daily Brief \u2014 midday edition, Thursday, December 17, 2026. Host: Noel.\n\nDutchess County's First 3 programme is building toward up to 1,000 new licensed childcare seats for children birth through age 3, backed by more than $20 million a year in state funding, but family enrollment does not start until 2027 and the full buildout runs through the end of 2029, so Mara Quinn's guide works the regulated system that exists today in seven steps. Four state attorneys general have sued nine AI brands in federal court in Rhode Island, seeking court-ordered safety requirements, independent monitors, and incident disclosures before high-risk models are released. And Governor Hochul has signed a law, born of a Dutchess County abuse case, requiring sex-offender registry checks at youth programmes across New York, effective June 2027.\n\n## Sources\n\n- RFTUV, Mara Quinn, \"You Cannot Find Childcare in Dutchess County. Here Are the 7 Steps That Actually Work.\", December 16, 2026 \u2014 https://rftuv.ai/news/you-cannot-find-childcare-in-dutchess-county-here-are-the-7-steps-that-actually-work\n- RFTUV, Callahan Blackwood, \"They Promised Childcare by 2029. They Can't Pay Unemployment in 2026.\", December 17, 2026 \u2014 https://rftuv.ai/news/they-promised-childcare-by-2029-they-cant-pay-unemployment-in-2026\n- RFTUV, Ellis Ward, \"Before the Next AI Reaches You, Four States Want It Tested First\", December 17, 2026 \u2014 https://rftuv.ai/news/before-the-next-ai-reaches-you-four-states-want-it-tested-first\n- RFTUV, Mara Quinn, \"Your Kid's Coach Now Gets Three Registry Checks. A Dutchess Case Is Why.\", December 17, 2026 \u2014 https://rftuv.ai/news/your-kids-coach-now-gets-three-registry-checks-a-dutchess-case-is-why",
+     "description_source": "shownotes",
+     "guid": "49c9dd6c-0566-5d74-a1ec-ae218161ec60",
+     "guid_source": "provisional",
+     "pubDate": "Thu, 17 Dec 2026 12:00:00 +0000",
+     "pubDate_derived": true,
+     "include_in_feed": false,
+     "asset_name": "ep094.mp3",
+     "enclosure_url": "https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-briefing/ep094.mp3",
+     "artwork_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/ep094.jpg",
+     "transcript_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/briefing/ep094.txt"
     }
    ]
   },
