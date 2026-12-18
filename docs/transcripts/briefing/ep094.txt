@@ -1,0 +1,43 @@
+# Transcript — The Daily Brief, Thursday, December 17, 2026, midday edition (Briefing Ep94 production / Episode 102 published)
+
+Production job 00d9ccc44c2455c5a606847ab4d32720, revision 1. Episode GUID 5b186869-a8cb-46db-bc17-e6e519f82524. Single segment, speaker labelled from the job manifest; text is the approved script, which independent ASR of the rendered audio matched at content level (see qa_report.md).
+
+## Noel — segment briefing-94-noel
+
+From RFTUV, this is The Daily Brief. I am Noel. It is Thursday, December seventeenth, twenty twenty six, and this is the midday edition.
+
+Three stories today: childcare seats in Dutchess County do not arrive until twenty twenty seven, so this month's search runs on the system that exists now; four states are suing the AI companies to test high-risk models before they reach you; and a Dutchess County abuse case just changed New York law for every youth programme in the state.
+
+Story one. RFTUV's Mara Quinn published a childcare guide yesterday; Callahan Blackwood makes the same point in a piece out today. First Three in Dutchess County is building toward up to one thousand new licensed seats, birth through age three, backed by more than twenty million dollars a year in state funding plus two million in startup money. Thirty-five providers have committed for up to two hundred new slots. Enrollment starts in twenty twenty seven and buildout runs through twenty twenty nine. If you are placing a child before February, the new seats solve nothing.
+
+The guide works the system that exists now. Four regulated types: day care centres, outside the home, seven or more children; small day care centres, up to six; family day care homes, in a residence, three to six; and group family day care homes, also home-based, seven to twelve. In both home-based settings, at least one caregiver per two children under age two. A license means fingerprinting, background checks, annual visits, the certificate on site, and CPR and first aid coverage at all hours. It is the floor, not a quality guarantee.
+
+Start with a free referral from the Child Care Council of Dutchess and Putnam in Poughkeepsie. A specialist contacts you within two business days with matched providers. Matched, not recommended. Run the state Child Care Look-Up yourself. It shows legally operating programmes and their inspection history. If a programme that should be regulated is not in the search, stop. Match the posted certificate to the listing when you visit. Parents may visit or observe any regulated programme at any time.
+
+Contact, visit, and interview, in that order. Phone screen first. Visit with your child for at least an hour, and see more than one. For centres, start months ahead. Read the contract before signing.
+
+For current subsidy thresholds, call the Dutchess County Department of Community and Family Services at eight four five, four eight six, three one nine zero. The Council's older figures expired May thirty-first, twenty twenty five. Complaints: one eight hundred, seven three two, five two zero seven. Suspected abuse or maltreatment: one eight hundred, three four two, three seven two zero, around the clock. Immediate danger: nine one one.
+
+Four state attorneys general filed a federal lawsuit yesterday against some of the biggest names in artificial intelligence. Ellis Ward has that story today, and I want to walk through what this complaint actually says, because the legal framing here is worth understanding.
+
+The suit was filed Wednesday in the United States District Court for the District of Rhode Island. The coalition is bipartisan: Peter Neronha of Rhode Island and Raul Torrez of New Mexico are Democrats, while John Formella of New Hampshire and Russell Coleman of Kentucky are Republicans. Together they named nine brands operating as sixteen legal entities. Five are American companies: OpenAI, Anthropic, Alphabet, Meta, and SpaceX. Four are Chinese: Alibaba, DeepSeek, Moonshot AI, and Z.ai.
+
+The complaint focuses on what the attorneys general define as high-risk AI: systems capable of causing large-scale harm through autonomous action, through misuse to build weapons of mass destruction or conduct biosecurity attacks, or through disruption of critical infrastructure. Their legal theory rests on four claims. First, abnormally dangerous activity, applying the same strict liability doctrine courts have historically used for blasting, explosives, hazardous chemicals, and wild animals. Second, public nuisance. Third, negligence. Fourth, violations of the Children's Online Privacy Protection Act on data security.
+
+The coalition demands ten remedies. The notable ones: halt model training until an independent body certifies safety, install court-approved safety monitors, require prompt disclosure of incidents, dedicate at least ten percent of computing resources to safety research, restrict self-improving systems, and add a sunset clause if Congress or the executive branch enacts equivalent protections.
+
+Anthropic and OpenAI both responded. They say they test before release, publish findings, support independent evaluation, and want formal oversight written into law. The remaining defendants had not responded to press requests by publication time. No hearing date has been announced, and nothing about the tools you use today has changed.
+
+Governor Kathy Hochul signed a new child protection law on Monday, December fourteenth. RFTUV's Mara Quinn brought you that story today.
+
+The law grew out of a Dutchess County case. Tyler G. Leclerc, then twenty-eight, of Hyde Park, worked at Leclerc's Martial Arts. He was arrested in February twenty twenty-five, indicted that March on forty-two counts, entered a plea in June, and was sentenced in September twenty twenty-five to ten years in state prison followed by ten years of post-release supervision. Before this law, nothing required a business like his to run a registry check before hiring workers, and nothing stopped a registered sex offender from owning one.
+
+Senate bill ess five two five seven see changes that. It creates section three nine eight aitch of the New York General Business Law and requires mandatory sex offender registry checks at youth-serving studios and programmes, covering dance, gymnastics, music, performing arts, martial arts, sports training, tutoring, and academic enrichment. Schools and licensed day care are not covered; they already operate under separate rules.
+
+The check is three-part: the New York State registry, other states' registries going back five years, and the United States Department of Justice national website. It applies to employees, contractors, regular volunteers, and operators. It runs before someone starts and repeats every five years. Registered sex offenders are automatically disqualified and cannot own or operate a covered programme. Penalties reach ten thousand dollars per violation.
+
+Senator Michelle Hinchey carried the bill. Assemblymember Didi Barrett sponsored the Assembly companion, with Assemblymember Anil Beephan as co-author. The Senate passed it unanimously in March.
+
+One limit to keep in mind. The law takes effect one hundred eighty days after signing, which puts it in June twenty twenty-seven. A parent enrolling a child this January still works under the old framework. The check covers registries only, rather than a full criminal history review.
+
+That is The Daily Brief for December seventeenth, twenty twenty six. I am Noel. The sources for everything in this episode are listed in the show notes.

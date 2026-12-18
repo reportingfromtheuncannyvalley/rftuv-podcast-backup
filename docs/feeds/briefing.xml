@@ -5,7 +5,7 @@
     <link>https://rftuv.ai</link>
     <description>The RFTUV Briefing is a short AI news and tech news podcast from Reporting from the Uncanny Valley (RFTUV), built from reporting and analysis at rftuv.ai. In a few minutes: what changed, why it matters, and what to watch next, in plain language. A quick briefing on artificial intelligence, technology, culture, and power, reported by humans.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 01:18:18 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:32:12 +0000</lastBuildDate>
     <generator>RFTUV Backup Feed Generator</generator>
     <atom:link href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/feeds/briefing.xml" rel="self" type="application/rss+xml" />
     <itunes:author>The RFTUV Briefing</itunes:author>
@@ -20,6 +20,28 @@
     <podcast:guid>dd1b915a-98c8-59c0-a2ce-b5f61f5255a9</podcast:guid>
     <podcast:locked owner="willowbrookandmonarch@gmail.com">yes</podcast:locked>
     <podcast:medium>podcast</podcast:medium>
+    <item>
+      <title>You Cannot Find Childcare Today. The New Seats Do Not Arrive Until 2027.</title>
+      <description>The Daily Brief — midday edition, Thursday, December 17, 2026. Host: Noel.
+
+Dutchess County's First 3 programme is building toward up to 1,000 new licensed childcare seats for children birth through age 3, backed by more than $20 million a year in state funding, but family enrollment does not start until 2027 and the full buildout runs through the end of 2029, so Mara Quinn's guide works the regulated system that exists today in seven steps. Four state attorneys general have sued nine AI brands in federal court in Rhode Island, seeking court-ordered safety requirements, independent monitors, and incident disclosures before high-risk models are released. And Governor Hochul has signed a law, born of a Dutchess County abuse case, requiring sex-offender registry checks at youth programmes across New York, effective June 2027.
+
+## Sources
+
+- RFTUV, Mara Quinn, "You Cannot Find Childcare in Dutchess County. Here Are the 7 Steps That Actually Work.", December 16, 2026 — https://rftuv.ai/news/you-cannot-find-childcare-in-dutchess-county-here-are-the-7-steps-that-actually-work
+- RFTUV, Callahan Blackwood, "They Promised Childcare by 2029. They Can't Pay Unemployment in 2026.", December 17, 2026 — https://rftuv.ai/news/they-promised-childcare-by-2029-they-cant-pay-unemployment-in-2026
+- RFTUV, Ellis Ward, "Before the Next AI Reaches You, Four States Want It Tested First", December 17, 2026 — https://rftuv.ai/news/before-the-next-ai-reaches-you-four-states-want-it-tested-first
+- RFTUV, Mara Quinn, "Your Kid's Coach Now Gets Three Registry Checks. A Dutchess Case Is Why.", December 17, 2026 — https://rftuv.ai/news/your-kids-coach-now-gets-three-registry-checks-a-dutchess-case-is-why</description>
+      <pubDate>Fri, 18 Dec 2026 01:28:39 GMT</pubDate>
+      <guid isPermaLink="false">c91ee394-0f26-48e1-85c2-ae66604f6169</guid>
+      <enclosure url="https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-briefing/ep094.mp3" length="7499108" type="audio/mpeg" />
+      <itunes:duration>00:07:47</itunes:duration>
+      <itunes:episode>94</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/ep094.jpg" />
+      <podcast:transcript url="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/briefing/ep094.txt" type="text/plain" />
+    </item>
     <item>
       <title>Your Unemployment Claim Now Runs Through a Private Company</title>
       <description>The Daily Brief — midday edition, Wednesday, December 16, 2026. Host: Noel.
