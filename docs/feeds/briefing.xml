@@ -5,7 +5,7 @@
     <link>https://rftuv.ai</link>
     <description>The RFTUV Briefing is a short AI news and tech news podcast from Reporting from the Uncanny Valley (RFTUV), built from reporting and analysis at rftuv.ai. In a few minutes: what changed, why it matters, and what to watch next, in plain language. A quick briefing on artificial intelligence, technology, culture, and power, reported by humans.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 17:40:43 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 17:52:24 +0000</lastBuildDate>
     <generator>RFTUV Backup Feed Generator</generator>
     <atom:link href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/feeds/briefing.xml" rel="self" type="application/rss+xml" />
     <itunes:author>The RFTUV Briefing</itunes:author>
@@ -20,6 +20,23 @@
     <podcast:guid>dd1b915a-98c8-59c0-a2ce-b5f61f5255a9</podcast:guid>
     <podcast:locked owner="willowbrookandmonarch@gmail.com">yes</podcast:locked>
     <podcast:medium>podcast</podcast:medium>
+    <item>
+      <title>A Wrong Valve Sent Flames Over Your Street. The Bill Is $150,000.</title>
+      <description>A Central Hudson mechanic pulled the wrong valve at a Hopewell Junction regulator station in September 2024, and the flames reached more than one hundred feet over Crest Court. The Public Service Commission has now adopted a settlement: one hundred fifty thousand dollars from shareholders to the state treasury, no admission of liability, and a list of fixes, from nine one one addresses at every station to valve labels, with no completion deadline and no verification mechanism in the agreement. Callahan Blackwood walks the record, including the Wappingers Falls case where the company did admit it failed to provide safe and adequate service.
+
+Ellis Ward reports from East Fishkill, where a one hundred seventy thousand square foot data center for Hudson River Trading has been sized at forty nine point five megawatts, just under the governor's fifty megawatt line, and where Governor Hochul's decision on the state's data center bill, due Wednesday, December twenty third, decides which line governs it.
+
+And June Mercer has the Dutchess County budget, where County Executive Sue Serino vetoed thirty thousand dollars for Poughkeepsie and ten thousand for Fishkill in Drug Task Force reimbursements, and the Legislature's one override motion was never seconded.</description>
+      <pubDate>Sun, 20 Dec 2026 17:48:39 GMT</pubDate>
+      <guid isPermaLink="false">b23d7add-3bae-429e-b662-0ee4742e1a39</guid>
+      <enclosure url="https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-briefing/ep096.mp3" length="7136612" type="audio/mpeg" />
+      <itunes:duration>00:07:24</itunes:duration>
+      <itunes:episode>96</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/ep096.jpg" />
+      <podcast:transcript url="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/briefing/ep096.txt" type="text/plain" />
+    </item>
     <item>
       <title>Your Unemployment Claim Hangs Up by Design. Albany Promises 2029.</title>
       <description>The Daily Brief, midday edition, Friday, December 18, 2026. Host: Noel.
