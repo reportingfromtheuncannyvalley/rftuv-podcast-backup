@@ -1,6 +1,6 @@
 {
  "audio_host": "github-releases",
- "generated": "2026-12-20T17:50:18.590036+00:00",
+ "generated": "2026-12-21T00:49:43.246517+00:00",
  "shows": [
   {
    "artwork_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/cover.jpg",
@@ -5257,6 +5257,33 @@
      "status_raw": "recorded",
      "title": "Your Newest Firefighters Were Arrested at a 7-Eleven in Mount Vernon",
      "transcript_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/dead-air-valley/ep043.txt"
+    },
+    {
+     "episode_number": 44,
+     "production_episode_number": 44,
+     "title": "Salt Point Waited Four Years for the Taproom a Diesel Man Built",
+     "bundle_title": "Salt Point Waited Four Years for the Taproom a Diesel Man Built",
+     "source": "network-bundle",
+     "bundle_folder": "/home/hatch/workspace/podcast-network/archive/dead-air-valley/2026-12-20-ep44",
+     "audio_local_path": "/home/hatch/workspace/podcast-network/archive/dead-air-valley/2026-12-20-ep44/audio.mp3",
+     "audio_bytes": 15464420,
+     "duration_seconds": 965,
+     "duration": "00:16:05",
+     "duration_source": "bundle-metadata",
+     "date": "2026-12-20",
+     "feed_match": false,
+     "status_raw": "recorded",
+     "description": "Title: Salt Point Waited Four Years for the Taproom a Diesel Man Built\nDate: Sunday, December 20, 2026\nHost: Silas\n\nSilas tells how Salt Point got a room it did not know it was waiting for. Mike Bucey ran Goose's Diesel Truck Parts and Service in Pleasant Valley for twenty seven years and had never worked a day in food or beverage. In twenty twenty two his family bought forty acres off Route eighty two that had sat vacant for twelve years, and on August eighth, twenty twenty six, after Board of Health approvals, a septic job that took the longest of all, and a farm brewery license, The Hopyard Brewery at Washington Hollow opened its doors. The Poughkeepsie Journal calls the build a three year project; Mike Bucey's own account says about four years, and Silas leaves the two numbers where the record leaves them, the same way he leaves the two accounts of who brews the beer. What is not in dispute is the room: wood beams, a stone fireplace, small batch New York beer and cider, guest taps from across the state, and weekends that filled up by word of mouth alone. And the plan underneath it all: a father building a business to hand to his son, Gage Bucey, twenty one, who gave him the reason to finish it. Produced by Noel.\n\nSources:\n\t\u2022\tPoughkeepsie Journal (December 17, 2026), Nickie Hayes: Meet the family behind Salt Point's popular new brewery. The diesel years, the 2022 purchase, the approvals and the septic, the three year framing, the room, the beers, the family, and the plans.\n\t\u2022\tFresh Air NY (October 8, 2026): the Hopyard section of its Millbrook mainstays piece. Mike Bucey's own account of about four years, the twelve vacant years, the well water, the backup house plan, the sixty percent farm brewery ingredient rule, and Mike Bucey named as brewmaster.\n\t\u2022\tReporting from the Uncanny Valley (December 18, 2026), Mr. Brown: The Buceys Spent Four Years Building Salt Point a Taproom. It Opened in August. The published RFTUV feature this episode is built from, carrying both discrepancies as attributed.\n\t\u2022\tDaily Poughkeepsie (December 18, 2026): Salt Point's new Hopyard brewery is run by the Bucey family. Owners Mike and Kathy Bucey, and cocktails made with New York State spirits.\n\t\u2022\tToast listing: The HopYard Brewery at Washington Hollow, 4679 Route 82, Salt Point, New York. The street address only.",
+     "description_source": "shownotes",
+     "guid": "9ebda8ee-3577-5fd7-a7eb-0eac064639ed",
+     "guid_source": "provisional",
+     "pubDate": "Sun, 20 Dec 2026 12:00:00 +0000",
+     "pubDate_derived": true,
+     "include_in_feed": true,
+     "asset_name": "ep044.mp3",
+     "enclosure_url": "https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-dead-air-valley/ep044.mp3",
+     "artwork_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/dead-air-valley/ep044.jpg",
+     "transcript_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/dead-air-valley/ep044.txt"
     }
    ],
    "explicit": false,
