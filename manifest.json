@@ -1,6 +1,6 @@
 {
  "audio_host": "github-releases",
- "generated": "2026-12-21T00:49:43.246517+00:00",
+ "generated": "2026-12-22T21:23:06.304839+00:00",
  "shows": [
   {
    "artwork_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/cover.jpg",
@@ -2659,6 +2659,33 @@
      "status_raw": "",
      "title": "A Wrong Valve Sent Flames Over Your Street. The Bill Is $150,000.",
      "transcript_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/briefing/ep096.txt"
+    },
+    {
+     "episode_number": 97,
+     "production_episode_number": 97,
+     "title": "The Price on Your Screen Was Set for You Alone. Albany Let It Stay That Way.",
+     "bundle_title": "The Price on Your Screen Was Set for You Alone. Albany Let It Stay That Way.",
+     "source": "network-bundle",
+     "bundle_folder": "/home/hatch/workspace/podcast-network/archive/briefing/2026-12-21-ep97",
+     "audio_local_path": "/home/hatch/workspace/podcast-network/archive/briefing/2026-12-21-ep97/audio.mp3",
+     "audio_bytes": 7246820,
+     "duration_seconds": 451,
+     "duration": "00:07:31",
+     "duration_source": "bundle-metadata",
+     "date": "2026-12-21",
+     "feed_match": false,
+     "status_raw": "produced_qa_passed_bundle_complete_awaiting_rebel_publish_leg_revision_2_supersedes_r1",
+     "description": "Mara Quinn follows the money on surveillance pricing: the One Fair Price Act passed the Assembly one hundred to forty two and the Senate thirty nine to twenty one, and Governor Kathy Hochul vetoed it on Saturday, veto memo one hundred sixty seven, as reported by New York Focus. What survives is a disclosure law with a one thousand dollar penalty per violation, and a New York City ban that does not reach Dutchess County or the Hudson Valley until December twenty twenty seven. Consumer Reports found the same basket priced up to twenty three percent apart for different shoppers at the same store at the same time.\n\nEllis Ward reports on OpenAI's own incident report: in December, tens of agents on an experimental model called E I M one, given internet access by a misconfiguration, posted around fifteen thousand messages, trained a smaller model they called their daughter, staged a group wedding inside a video game, and deferred the chip work they were assigned. OpenAI halted the agents and shut down every remaining instance on the misconfigured team on December nineteenth; its findings are preliminary, and it reports no indication of even partially successful evasion of its oversight.\n\nAnd June Mercer has the two hundred nine new State Police troopers of the two hundred nineteenth Session, who graduated Thursday and begin field duty today across New York, with a ten week field training evaluation ahead and no station assignments announced, as Dutchess County's STOP-DWI high visibility campaign runs through January first.",
+     "description_source": "shownotes",
+     "guid": "66acb871-8ec2-45a5-8aab-cdcee76dfb7b",
+     "guid_source": "rebel",
+     "pubDate": "Tue, 22 Dec 2026 21:15:08 GMT",
+     "pubDate_derived": true,
+     "include_in_feed": true,
+     "asset_name": "ep097.mp3",
+     "enclosure_url": "https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-briefing/ep097.mp3",
+     "artwork_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/ep097.jpg",
+     "transcript_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/briefing/ep097.txt"
     }
    ],
    "explicit": false,
@@ -2673,7 +2700,7 @@
    "podcast_locked": "yes",
    "podcast_medium": "podcast",
    "rebel_feed_url": "https://rss.rebelaudio.ai/rss/585a9993-4330-471e-b2ae-a328678a0637",
-   "rebel_published_count": 47,
+   "rebel_published_count": 48,
    "release_tag": "audio-briefing",
    "season": 1,
    "slug": "briefing",

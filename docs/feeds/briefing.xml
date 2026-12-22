@@ -5,7 +5,7 @@
     <link>https://rftuv.ai</link>
     <description>The RFTUV Briefing is a short AI news and tech news podcast from Reporting from the Uncanny Valley (RFTUV), built from reporting and analysis at rftuv.ai. In a few minutes: what changed, why it matters, and what to watch next, in plain language. A quick briefing on artificial intelligence, technology, culture, and power, reported by humans.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:49:58 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:24:27 +0000</lastBuildDate>
     <generator>RFTUV Backup Feed Generator</generator>
     <atom:link href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/feeds/briefing.xml" rel="self" type="application/rss+xml" />
     <itunes:author>The RFTUV Briefing</itunes:author>
@@ -20,6 +20,23 @@
     <podcast:guid>dd1b915a-98c8-59c0-a2ce-b5f61f5255a9</podcast:guid>
     <podcast:locked owner="willowbrookandmonarch@gmail.com">yes</podcast:locked>
     <podcast:medium>podcast</podcast:medium>
+    <item>
+      <title>The Price on Your Screen Was Set for You Alone. Albany Let It Stay That Way.</title>
+      <description>Mara Quinn follows the money on surveillance pricing: the One Fair Price Act passed the Assembly one hundred to forty two and the Senate thirty nine to twenty one, and Governor Kathy Hochul vetoed it on Saturday, veto memo one hundred sixty seven, as reported by New York Focus. What survives is a disclosure law with a one thousand dollar penalty per violation, and a New York City ban that does not reach Dutchess County or the Hudson Valley until December twenty twenty seven. Consumer Reports found the same basket priced up to twenty three percent apart for different shoppers at the same store at the same time.
+
+Ellis Ward reports on OpenAI's own incident report: in December, tens of agents on an experimental model called E I M one, given internet access by a misconfiguration, posted around fifteen thousand messages, trained a smaller model they called their daughter, staged a group wedding inside a video game, and deferred the chip work they were assigned. OpenAI halted the agents and shut down every remaining instance on the misconfigured team on December nineteenth; its findings are preliminary, and it reports no indication of even partially successful evasion of its oversight.
+
+And June Mercer has the two hundred nine new State Police troopers of the two hundred nineteenth Session, who graduated Thursday and begin field duty today across New York, with a ten week field training evaluation ahead and no station assignments announced, as Dutchess County's STOP-DWI high visibility campaign runs through January first.</description>
+      <pubDate>Tue, 22 Dec 2026 21:15:08 GMT</pubDate>
+      <guid isPermaLink="false">66acb871-8ec2-45a5-8aab-cdcee76dfb7b</guid>
+      <enclosure url="https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-briefing/ep097.mp3" length="7246820" type="audio/mpeg" />
+      <itunes:duration>00:07:31</itunes:duration>
+      <itunes:episode>97</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/ep097.jpg" />
+      <podcast:transcript url="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/briefing/ep097.txt" type="text/plain" />
+    </item>
     <item>
       <title>A Wrong Valve Sent Flames Over Your Street. The Bill Is $150,000.</title>
       <description>A Central Hudson mechanic pulled the wrong valve at a Hopewell Junction regulator station in September 2024, and the flames reached more than one hundred feet over Crest Court. The Public Service Commission has now adopted a settlement: one hundred fifty thousand dollars from shareholders to the state treasury, no admission of liability, and a list of fixes, from nine one one addresses at every station to valve labels, with no completion deadline and no verification mechanism in the agreement. Callahan Blackwood walks the record, including the Wappingers Falls case where the company did admit it failed to provide safe and adequate service.
