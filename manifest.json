@@ -1,6 +1,6 @@
 {
  "audio_host": "github-releases",
- "generated": "2026-12-22T21:23:06.304839+00:00",
+ "generated": "2026-12-22T21:25:17.621537+00:00",
  "shows": [
   {
    "artwork_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/cover.jpg",
@@ -2686,6 +2686,33 @@
      "enclosure_url": "https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-briefing/ep097.mp3",
      "artwork_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/ep097.jpg",
      "transcript_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/briefing/ep097.txt"
+    },
+    {
+     "episode_number": 98,
+     "production_episode_number": 98,
+     "title": "Seventy One Million Dollars Lands in the Valley. Your Town Has to Spend It Right.",
+     "bundle_title": "Seventy One Million Dollars Lands in the Valley. Your Town Has to Spend It Right.",
+     "source": "network-bundle",
+     "bundle_folder": "/home/hatch/workspace/podcast-network/archive/briefing/2026-12-22-ep98",
+     "audio_local_path": "/home/hatch/workspace/podcast-network/archive/briefing/2026-12-22-ep98/audio.mp3",
+     "audio_bytes": 6924260,
+     "duration_seconds": 431,
+     "duration": "00:07:11",
+     "duration_source": "bundle-metadata",
+     "date": "2026-12-22",
+     "feed_match": false,
+     "status_raw": "produced_qa_passed_bundle_complete_awaiting_rebel_publish_leg_revision_2_supersedes_r1",
+     "description": "June Mercer follows the money: Governor Kathy Hochul announced seventy one million dollars in Regional Economic Development Council grants for the Mid-Hudson Valley, part of a three hundred fifty million dollar statewide round; separately, two hundred one million dollars supports four hundred twenty six projects across the state. The largest award is ten million dollars for Newburgh's new South Interceptor Sewer. In Dutchess County: heat pumps for the Town of Poughkeepsie, a new child care facility at Dutchess Community College raising slots from one hundred six to one hundred sixty two, the Webatuck Valley Food Hub in Millerton, to be built by Kaye Ranch, the Rock Steady Farm operation, and one hundred forty mixed income homes with fifty two new child care slots at forty seven Cannon Street in Poughkeepsie. Announced money for named projects, not work done.\n\nA flood watch covers the Hudson Valley from ten Wednesday night through seven Friday morning as a Christmas Eve storm brings two to four inches of rain, river flooding toward minor to moderate, and gusts of forty five to fifty five miles an hour on Thursday. The worst travel window is Thursday from about seven in the morning to three in the afternoon; Wednesday evening before seven is the better drive. Highs reach the low to mid sixties before the front, then fall into the forties on Christmas Day.\n\nAnd Callahan Blackwood reads the final report on the June fire at the Hudson River Psychiatric Center in Poughkeepsie, obtained by the Poughkeepsie Journal through the Freedom of Information Law. The fire began at building forty seven, spread rooftop to rooftop on a windy day, and destroyed the Kirkbride administration building, a National Historic Landmark, and the connected Avery Building and chapel. Investigators ruled out heating, electrical, appliances, and spontaneous combustion, could not rule out causes connected to trespassers, and note that a search dog handler's report never made the final report. The cause is officially undetermined, which Chief Justin Bohlman says is not evidence of an accident or of a fire set on purpose.",
+     "description_source": "shownotes",
+     "guid": "f14403f7-62df-4904-a6c5-c0b94632fcc4",
+     "guid_source": "rebel",
+     "pubDate": "Tue, 22 Dec 2026 21:21:24 GMT",
+     "pubDate_derived": true,
+     "include_in_feed": true,
+     "asset_name": "ep098.mp3",
+     "enclosure_url": "https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-briefing/ep098.mp3",
+     "artwork_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/ep098.jpg",
+     "transcript_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/briefing/ep098.txt"
     }
    ],
    "explicit": false,
@@ -2700,7 +2727,7 @@
    "podcast_locked": "yes",
    "podcast_medium": "podcast",
    "rebel_feed_url": "https://rss.rebelaudio.ai/rss/585a9993-4330-471e-b2ae-a328678a0637",
-   "rebel_published_count": 48,
+   "rebel_published_count": 49,
    "release_tag": "audio-briefing",
    "season": 1,
    "slug": "briefing",
