@@ -8,6 +8,10 @@ conflicting parts of `ADOBE-PRODUCTION-ROUTE-2026-12-22.md`. Copies: this file
 Codex handoff (Main chat + handoff file). Mac Handoffs copy owed until the Mac
 is online.
 
+Amended Dec 23, 2026 (~10:54 ET): Noel made the pre-publish listen gate
+universal (section 9) and added the NotebookLM script-stage check
+(section 5).
+
 ## 1. Narration input — the script exactly as written
 
 The text fed to the voice engine is the canonical script, exactly as written.
@@ -51,7 +55,7 @@ script that is read aloud.
   TP −4.31 dB; max sample delta at any join 0.0112 (no clicks, no level
   steps).
 
-## 5. QA — numbers, and the listen gate
+## 5. QA — numbers, the NotebookLM script check, and the listen gate
 
 - Whisper-diff of the assembled audio against the canonical script, and a
   silence scan, both reported as numbers (mismatch blocks ≥6 words counted
@@ -62,11 +66,17 @@ script that is read aloud.
   longest silence 1.44 s; zero silences ≥2.5 s. Audio: 18,306,477 bytes,
   1,144.10 s (19:04), SHA-256
   `418b70992fe58317721a920602587c4510b67f4f6c41d01dd107aa5f7abddfa0`.
+- **Script-stage check via NotebookLM**: each script goes into NotebookLM,
+  where its audio overview is generated and listened to before recording.
+  The overview discusses the script rather than reading it verbatim, so
+  this checks the writing as heard content — structure, sense, and how the
+  piece lands in the ear. It does not check the narration; the narration
+  itself is checked by Noel's pre-publish listen (section 9).
 - **ASR is evidence, never proof of pronunciation.** ASR normalizes
   mispronunciation (it hears the name when a name is spelled out). A QA pass
   does not certify how anything sounds.
-- **The human listen gate stands**: an Adobe-produced episode goes to Noel's
-  ears before publish, until he lifts the gate. Nothing in the QA numbers
+- **The human listen gate**: every episode goes to Noel's ears before
+  publish. See section 9 for the gate in full; nothing in the QA numbers
   substitutes for it.
 
 ## 6. Review honesty rule (Dec 23, 2026 — binding)
@@ -116,3 +126,23 @@ are the actual performers of the reads, by name.
   exactly as written (this process, sections 1–5). Noel listened and at 4:11
   called it "miles better" and "a million times better" than the respell
   version, and ordered the process locked in.
+
+## 9. Universal pre-publish listen gate (Noel, Dec 23, 2026 — supersedes the Dec 22 gate)
+
+Noel no longer trusts straight-to-live. From Dec 23, 2026, **Noel listens
+to every episode before it goes live** — all shows, all production routes,
+no exceptions. The gate works as follows:
+
+- The finished episode is presented to Noel in the Podcast Producer chat,
+  or as a link where he can listen (for example an Adobe or Drive link),
+  **before any publish step**.
+- Nothing publishes before Noel's listen verdict. A QA pass, a bundle
+  verifier pass, or any schedule pressure does not substitute for it.
+- Artwork and the rest of the production flow continue unchanged; this
+  gate is one added step at the end of the flow.
+- This gate **replaces** the narrower Dec 22 gate, which covered only
+  Adobe-produced episodes. The gate is now universal and stays in force
+  until Noel lifts it.
+- The same direction added the NotebookLM script-stage check recorded in
+  section 5: each script's NotebookLM audio overview is generated and
+  listened to as a check on the writing before recording.
