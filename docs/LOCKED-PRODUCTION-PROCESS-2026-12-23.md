@@ -37,6 +37,16 @@ script that is read aloud.
 - These settings were recovered Dec 22, 2026 from ChatGPT's earlier Adobe
   tuning session in the Firefly account history. They are locked; a casting
   change is a new decision, not an in-run adjustment.
+- Persona castings, Dec 23, 2026 (ElevenLabs Multilingual v2; Speed 0.97x,
+  Stability 66%, Similarity 80%, Style 0%, Speaker boost ON; full record in
+  `~/workspace/podcast-network/casting/CASTING-2026-12-23.md`, reel at
+  `casting/casting-reel-2026-12-23.mp3`):
+  - JUNE MERCER = **Jessica**
+  - CALLAHAN BLACKWOOD = **Daniel**
+  - MARA QUINN = **Matilda**
+  - ELLIS WARD = **Eric** (note: Eric also serves as Silas's alternate —
+    an overlap to keep in view if both ever speak in one episode)
+  - MR. BROWN = **Bill**
 
 ## 3. Chunking
 
@@ -79,6 +89,12 @@ script that is read aloud.
 - **ASR is evidence, never proof of pronunciation.** ASR normalizes
   mispronunciation (it hears the name when a name is spelled out). A QA pass
   does not certify how anything sounds.
+- **Hard-names reference**: the plain-script Ep49 render that passed Noel's
+  listen is the standing comparison standard for difficult names —
+  `~/workspace/podcast-network/reference/HARD-NAMES-REFERENCE.md`. Any
+  script containing the listed names, or names and places of the same kind,
+  is flagged at review against that reference before generation; the
+  reference audio, not ASR output, settles how a listed name should sound.
 - **The human listen gate**: every episode goes to Noel's ears before
   publish. See section 9 for the gate in full; nothing in the QA numbers
   substitutes for it.
