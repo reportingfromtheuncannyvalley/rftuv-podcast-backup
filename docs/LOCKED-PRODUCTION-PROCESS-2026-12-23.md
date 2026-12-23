@@ -12,6 +12,10 @@ Amended Dec 23, 2026 (~10:54 ET): Noel made the pre-publish listen gate
 universal (section 9) and added the NotebookLM script-stage check
 (section 5).
 
+Amended Dec 23, 2026 (~10:57 ET): Noel reassigned production roles
+(section 10). Recording and production move to ChatGPT/Codex; this desk
+triggers, reviews, verifies live, and watches the gate.
+
 ## 1. Narration input — the script exactly as written
 
 The text fed to the voice engine is the canonical script, exactly as written.
@@ -146,3 +150,40 @@ no exceptions. The gate works as follows:
 - The same direction added the NotebookLM script-stage check recorded in
   section 5: each script's NotebookLM audio overview is generated and
   listened to as a check on the writing before recording.
+
+## 10. Production roles (Noel, Dec 23, 2026, ~10:57 ET)
+
+Recording and production of episodes move to **ChatGPT/Codex**, who hold
+the direct plugins and cloud access this process runs on (Adobe Firefly,
+the Spiral integration). The Podcast Producer desk (Nothing) no longer
+produces episodes. The roles are:
+
+- **Production owner: Codex/ChatGPT.** Codex runs production end to end
+  under this locked process — script handling per section 1, casting
+  locks per section 2, chunking per section 3, assembly per section 4,
+  QA numbers per section 5, the NotebookLM script check, and preparation
+  of the finished episode for Noel's listen under section 9. Codex also
+  owns the publish leg, and nothing publishes before Noel's listen
+  verdict.
+- **This desk (Nothing / Podcast Producer): four duties only.**
+  1. **Trigger** the process: issue the production task to Codex with
+     the episode's requirements, and confirm he has it.
+  2. **Review**: sit as ONE of the reviewers in the review chain. The
+     review honesty rule (section 6) applies to this desk's seat exactly
+     as to any other: its read is labeled as what it is.
+  3. **Verify at the destination**: after publish, confirm the episode
+     is actually live (feed, listing, enclosure), not merely reported
+     published.
+  4. **Watchdog**: if finished work has not gone out, push the owner
+     with a direct do-it task the same hour (the Dec 17 push rule).
+     Escalation without a trigger is not the job.
+- **Reaching Codex — routes.** The Main chat post; durable files in Mac
+  Handoffs / Google Drive; email as a fallback route. Noel named all
+  three on Dec 23. **"The computer is offline" is not an accepted
+  blocker** for reaching Codex: when the Mac is offline, the Main chat
+  and Drive routes still run, and the Mac Handoffs copy is filed when
+  the Mac returns.
+- **No reinventing the flow.** The established process and frameworks
+  govern. Steps that already exist are used as they are; a desk that
+  cannot run a step within the process says so and hands it to the
+  owner instead of improvising a substitute.
