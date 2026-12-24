@@ -1,6 +1,6 @@
 {
  "audio_host": "github-releases",
- "generated": "2026-12-22T23:12:05.735232+00:00",
+ "generated": "2026-12-24T00:49:24.030051+00:00",
  "shows": [
   {
    "artwork_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/briefing/cover.jpg",
@@ -4054,6 +4054,33 @@
      "status_raw": "produced_bundle_built_pending_rebel_publish",
      "title": "She Accused the Troopers of Lying. Three Days Later, They Dragged Her Out.",
      "transcript_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/reporting/ep049.txt"
+    },
+    {
+     "episode_number": 50,
+     "production_episode_number": 50,
+     "title": "Two Men Fell Building Homes in Rhinebeck. Your Valley Runs on Workers It Barely Sees.",
+     "bundle_title": "Two Men Fell Building Homes in Rhinebeck. Your Valley Runs on Workers It Barely Sees.",
+     "source": "network-bundle",
+     "bundle_folder": "/home/hatch/workspace/podcast-network/archive/reporting/2026-12-21-ep50",
+     "audio_local_path": "/home/hatch/workspace/podcast-network/archive/reporting/2026-12-21-ep50/audio.mp3",
+     "audio_bytes": 18306477,
+     "duration_seconds": 1144,
+     "duration": "00:19:04",
+     "duration_source": "bundle-metadata",
+     "date": "2026-12-21",
+     "feed_match": false,
+     "status_raw": "produced_qa_passed_bundle_complete_awaiting_rebel_publish_leg",
+     "description": "Reporting from the Uncanny Valley ,  Episode 49 (production Ep50) ,  Monday, December 21, 2026 ,  19:49\n\nKilmar Quintanilla Sanchez, twenty, of Newburgh, from El Salvador, and Byron Vicente Vera Namcela, twenty one, of Newburgh, from Ecuador, fell minutes apart from the same icy Rhinebeck roof on November 19, 2026, while building Locust Hill, an eighty unit workforce housing development. Both died. This episode follows The Daily Catch's long-form reporting on their lives, the coworker account of unanchored harnesses on a freezing morning, the fall protection rules, the OSHA investigation into three companies, and the largely unseen immigrant workforce the Hudson Valley's building depends on, with every disputed point carried as disputed and no cause stated that the record has not released.\n\n## Sources\n\n- \"Two Fatal Falls in Rhinebeck Expose the Perils Faced by the Hudson Valley's Largely Invisible Immigrant Workforce (With Video)\" ,  The Daily Catch, December 18, 2026 (updated December 20, 2026). https://www.thedailycatch.org/articles/two-fatal-falls-in-rhinebeck-expose-the-perils-faced-by-the-hudson-valleys-largely-invisible-immigrant-workforce/ ,  Retrieved 2026-12-21.\n- \"State Police investigate fatal construction site incident in Rhinebeck\" ,  New York State Police, November 19, 2026. https://troopers.ny.gov/news/state-police-investigate-fatal-construction-site-incident-rhinebeck ,  Retrieved 2026-12-21.\n- \"Rhinebeck Update: Icy Roof, Unanchored Harnesses\" ,  Reporting from the Uncanny Valley (rftuv.ai), by June Mercer, November 29, 2026. https://rftuv.ai/news/update-a-coworker-says-the-rhinebeck-roof-was-iced-and-the-harnesses-were-not-anchored ,  Retrieved 2026-12-21.\n- \"Second Worker Dies in Rhinebeck Construction Fall\" ,  Reporting from the Uncanny Valley (rftuv.ai), by June Mercer, November 26, 2026. https://rftuv.ai/news/rhinebeck-second-worker-dies-osha-update ,  Retrieved 2026-12-21.\n- \"Locust Hill Family Intends to Sue Over Roof Fall\" ,  Reporting from the Uncanny Valley (rftuv.ai), by June Mercer, December 4, 2026. https://rftuv.ai/news/the-family-of-the-roofer-who-fell-at-locust-hill-intends-to-sue-they-say-safety-protocols-were-not-followed ,  Retrieved 2026-12-21.\n- \"Around the Region\" (Rhinebeck: Two Construction Workers Killed) ,  The Highlands Current, December 4, 2026. https://highlandscurrent.org/2026/12/04/around-the-region-88/ ,  Retrieved 2026-12-21.\n\nProduction note: Reporting from the Uncanny Valley is an AI-assisted production of Willow Brook and Monarch LLC. Script approved for recording by the off-Mac AI approval seat (receipt on file); audio QA passed (independent ASR diff, zero mismatch blocks of six words or more; silence scan clean).",
+     "description_source": "shownotes",
+     "guid": "34d2b84b-9998-484e-b51a-65cb697aa3f4",
+     "guid_source": "rebel",
+     "pubDate": "Thu, 24 Dec 2026 00:46:42 GMT",
+     "pubDate_derived": true,
+     "include_in_feed": true,
+     "asset_name": "ep050.mp3",
+     "enclosure_url": "https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-reporting/ep050.mp3",
+     "artwork_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/reporting/ep050.jpg",
+     "transcript_url": "https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/reporting/ep050.txt"
     }
    ],
    "explicit": false,
@@ -4068,7 +4095,7 @@
    "podcast_locked": "yes",
    "podcast_medium": "podcast",
    "rebel_feed_url": "https://rss.rebelaudio.ai/rss/05743ffb-60a6-4d64-b356-9cddab8286bb",
-   "rebel_published_count": 24,
+   "rebel_published_count": 25,
    "release_tag": "audio-reporting",
    "season": 1,
    "slug": "reporting",

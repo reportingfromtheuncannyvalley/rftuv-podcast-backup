@@ -5,7 +5,7 @@
     <link>https://rftuv.ai</link>
     <description>Reporting from the Uncanny Valley is a technology and culture podcast hosted by Noel Brown from New York's Hudson Valley. It covers artificial intelligence, tech power, and the culture around new machines through essays, field notes, and conversations, with the reporting behind them at rftuv.ai. Plainspoken and curious, with no hype and no tribal politics. New episodes from the valley where the future arrives early and a little strange.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 23:23:11 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:54:35 +0000</lastBuildDate>
     <generator>RFTUV Backup Feed Generator</generator>
     <atom:link href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/feeds/reporting.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Reporting from the Uncanny Valley</itunes:author>
@@ -21,6 +21,32 @@
     <podcast:locked owner="willowbrookandmonarch@gmail.com">yes</podcast:locked>
     <podcast:medium>podcast</podcast:medium>
     <podcast:location>Hudson Valley, New York, USA</podcast:location>
+    <item>
+      <title>Two Men Fell Building Homes in Rhinebeck. Your Valley Runs on Workers It Barely Sees.</title>
+      <description>Reporting from the Uncanny Valley ,  Episode 49 (production Ep50) ,  Monday, December 21, 2026 ,  19:49
+
+Kilmar Quintanilla Sanchez, twenty, of Newburgh, from El Salvador, and Byron Vicente Vera Namcela, twenty one, of Newburgh, from Ecuador, fell minutes apart from the same icy Rhinebeck roof on November 19, 2026, while building Locust Hill, an eighty unit workforce housing development. Both died. This episode follows The Daily Catch's long-form reporting on their lives, the coworker account of unanchored harnesses on a freezing morning, the fall protection rules, the OSHA investigation into three companies, and the largely unseen immigrant workforce the Hudson Valley's building depends on, with every disputed point carried as disputed and no cause stated that the record has not released.
+
+## Sources
+
+- "Two Fatal Falls in Rhinebeck Expose the Perils Faced by the Hudson Valley's Largely Invisible Immigrant Workforce (With Video)" ,  The Daily Catch, December 18, 2026 (updated December 20, 2026). https://www.thedailycatch.org/articles/two-fatal-falls-in-rhinebeck-expose-the-perils-faced-by-the-hudson-valleys-largely-invisible-immigrant-workforce/ ,  Retrieved 2026-12-21.
+- "State Police investigate fatal construction site incident in Rhinebeck" ,  New York State Police, November 19, 2026. https://troopers.ny.gov/news/state-police-investigate-fatal-construction-site-incident-rhinebeck ,  Retrieved 2026-12-21.
+- "Rhinebeck Update: Icy Roof, Unanchored Harnesses" ,  Reporting from the Uncanny Valley (rftuv.ai), by June Mercer, November 29, 2026. https://rftuv.ai/news/update-a-coworker-says-the-rhinebeck-roof-was-iced-and-the-harnesses-were-not-anchored ,  Retrieved 2026-12-21.
+- "Second Worker Dies in Rhinebeck Construction Fall" ,  Reporting from the Uncanny Valley (rftuv.ai), by June Mercer, November 26, 2026. https://rftuv.ai/news/rhinebeck-second-worker-dies-osha-update ,  Retrieved 2026-12-21.
+- "Locust Hill Family Intends to Sue Over Roof Fall" ,  Reporting from the Uncanny Valley (rftuv.ai), by June Mercer, December 4, 2026. https://rftuv.ai/news/the-family-of-the-roofer-who-fell-at-locust-hill-intends-to-sue-they-say-safety-protocols-were-not-followed ,  Retrieved 2026-12-21.
+- "Around the Region" (Rhinebeck: Two Construction Workers Killed) ,  The Highlands Current, December 4, 2026. https://highlandscurrent.org/2026/12/04/around-the-region-88/ ,  Retrieved 2026-12-21.
+
+Production note: Reporting from the Uncanny Valley is an AI-assisted production of Willow Brook and Monarch LLC. Script approved for recording by the off-Mac AI approval seat (receipt on file); audio QA passed (independent ASR diff, zero mismatch blocks of six words or more; silence scan clean).</description>
+      <pubDate>Thu, 24 Dec 2026 00:46:42 GMT</pubDate>
+      <guid isPermaLink="false">34d2b84b-9998-484e-b51a-65cb697aa3f4</guid>
+      <enclosure url="https://github.com/reportingfromtheuncannyvalley/rftuv-podcast-backup/releases/download/audio-reporting/ep050.mp3" length="18306477" type="audio/mpeg" />
+      <itunes:duration>00:19:04</itunes:duration>
+      <itunes:episode>50</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/art/reporting/ep050.jpg" />
+      <podcast:transcript url="https://reportingfromtheuncannyvalley.github.io/rftuv-podcast-backup/transcripts/reporting/ep050.txt" type="text/plain" />
+    </item>
     <item>
       <title>She Accused the Troopers of Lying. Three Days Later, They Dragged Her Out.</title>
       <description>Reporting from the Uncanny Valley — Episode 48 (production Ep49) — Friday, December 18, 2026 — 17:21
