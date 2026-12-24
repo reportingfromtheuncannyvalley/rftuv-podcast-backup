@@ -38,7 +38,9 @@ script that is read aloud.
   Speaker boost ON.
 - SILAS = **Brian**: Speed 0.96x, Stability 68%, Similarity 80%, Style 0%,
   Speaker boost ON. **Eric** is the recorded Silas alternate (same settings
-  family).
+  family). Brian was recovered from an earlier tuning session, not honed
+  for Silas in this cast; Codex is to review and hone the tuning for
+  Silas specifically and report what changed (Noel, Dec 23, 2026).
 - These settings were recovered Dec 22, 2026 from ChatGPT's earlier Adobe
   tuning session in the Firefly account history. They are locked; a casting
   change is a new decision, not an in-run adjustment.
@@ -51,7 +53,10 @@ script that is read aloud.
   - MARA QUINN = **Matilda**
   - ELLIS WARD = **Eric** (note: Eric also serves as Silas's alternate —
     an overlap to keep in view if both ever speak in one episode)
-  - MR. BROWN = **Bill**
+  - MR. BROWN = **casting VOID** (Dec 23, 2026, Noel): Mr. Brown is Black
+    and British; the Dec 23 casting on Bill does not fit the persona and
+    is out. Recast required through Codex: a Black British male voice,
+    senior, polished, tastemaker presence.
 
 ## 3. Chunking
 
