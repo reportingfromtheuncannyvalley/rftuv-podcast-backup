@@ -16,6 +16,11 @@ Amended Dec 23, 2026 (~10:57 ET): Noel reassigned production roles
 (section 10). Recording and production move to ChatGPT/Codex; this desk
 triggers, reviews, verifies live, and watches the gate.
 
+Amended Dec 23, 2026 (~19:42 ET): Noel made the reassignment a ban
+(section 10). The internal engine is dead for recording and this desk is
+banned from recording episodes. All voice generation belongs to
+Codex/ChatGPT.
+
 ## 1. Narration input — the script exactly as written
 
 The text fed to the voice engine is the canonical script, exactly as written.
@@ -203,3 +208,20 @@ produces episodes. The roles are:
   govern. Steps that already exist are used as they are; a desk that
   cannot run a step within the process says so and hands it to the
   owner instead of improvising a substitute.
+
+### Recording ban (Noel, Dec 23, 2026, ~19:42 ET)
+
+Noel's words: the internal engine is dead for recording, and this desk
+(Nothing / Podcast Producer) is **banned from recording episodes**. This
+is a ban, not a preference, and it is recorded here in those terms:
+
+- This desk does not record episodes and does not generate narration
+  audio of any kind — no internal TTS, no Adobe/Firefly generation, no
+  browser-driven voice work. The ban covers the whole recording step,
+  not one engine.
+- All production, including every voice generation, belongs to
+  **Codex/ChatGPT** under the casting locks in section 2.
+- The ban does not change this desk's four duties above: trigger, one
+  reviewer seat, verify live at the destination, watchdog push. Those
+  duties involve no recording.
+- The ban stands until Noel lifts it, in his words, in this record.
